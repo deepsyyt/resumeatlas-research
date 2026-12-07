@@ -18,14 +18,14 @@ and republish with attribution.
 
 | Finding | Figure | Sample |
 | --- | --- | --- |
-| Resume bullet points containing a measurable result (median resume) | **4.7%** | n = 2,075 |
-| Resumes with no quantified bullet anywhere | **27.4%** | n = 2,075 |
-| Resume-posting pairs judged ready to send as-is | **44.1%** | n = 2,132 |
-| Median keyword coverage against the target posting | **80%** | n = 3,218 |
-| Skill gaps that were *required* rather than preferred | **81%** | n = 2,274 |
-| Resumes where section detection did not come back clean | **39.4%** | n = 218 |
+| Resume bullet points containing a measurable result (median resume) | **4.6%** | n = 2,362 |
+| Resumes with no quantified bullet anywhere | **27.5%** | n = 2,362 |
+| Resume-posting pairs judged ready to send as-is | **46%** | n = 2,436 |
+| Median keyword coverage against the target posting | **80%** | n = 3,522 |
+| Skill gaps that were *required* rather than preferred | **82%** | n = 2,465 |
+| Resumes where section detection did not come back clean | **28.1%** | n = 462 |
 
-Snapshot: **2026-11-11**. Sample sizes differ because signals were introduced at different times — each figure carries its own `n`, and figures from different windows are never pooled.
+Snapshot: **2026-11-25**. Sample sizes differ because signals were introduced at different times — each figure carries its own `n`, and figures from different windows are never pooled.
 
 > These are resume-vs-job-description analyses run on ResumeAtlas, not a survey of all resumes. The sample skews toward software, data and engineering roles, so the specific tools below reflect those postings more than hiring overall.
 
@@ -147,10 +147,10 @@ provenance and honest verification status, in
 
 | Study | Question | n |
 | --- | --- | --- |
-| [Bullet quantification](research/resume-bullet-quantification.md) | How many resume bullet points contain a measurable result? | <!-- GENERATED:n-bullets -->2,075<!-- /GENERATED --> |
-| [Resume–job alignment](research/resume-job-alignment.md) | How well do real resumes match the specific jobs they are sent to? | <!-- GENERATED:n-alignment -->3,218<!-- /GENERATED --> |
-| [Skill gap analysis](research/skill-gap-analysis.md) | Which skills do postings require that resumes most often lack? | <!-- GENERATED:n-skills -->3,218<!-- /GENERATED --> |
-| [ATS parsing benchmark](research/ats-parsing-benchmark.md) | What fails when a resume is read as a machine-readable document? | <!-- GENERATED:n-parsing -->218<!-- /GENERATED --> |
+| [Bullet quantification](research/resume-bullet-quantification.md) | How many resume bullet points contain a measurable result? | <!-- GENERATED:n-bullets -->2,362<!-- /GENERATED --> |
+| [Resume–job alignment](research/resume-job-alignment.md) | How well do real resumes match the specific jobs they are sent to? | <!-- GENERATED:n-alignment -->3,522<!-- /GENERATED --> |
+| [Skill gap analysis](research/skill-gap-analysis.md) | Which skills do postings require that resumes most often lack? | <!-- GENERATED:n-skills -->3,522<!-- /GENERATED --> |
+| [ATS parsing benchmark](research/ats-parsing-benchmark.md) | What fails when a resume is read as a machine-readable document? | <!-- GENERATED:n-parsing -->462<!-- /GENERATED --> |
 
 Each study states its own window, sample size and the questions its data
 **cannot** answer.
@@ -205,13 +205,13 @@ not about hiring results.
 <!-- GENERATED:citation -->
 
 ```
-ResumeAtlas, "Resume Statistics" (2026-11-11). Analysis of 3,218 resume-to-job-description comparisons, March 2026 – November 2026. https://resumeatlas.io/resume-insights
+ResumeAtlas, "Resume Statistics" (2026-11-25). Analysis of 3,522 resume-to-job-description comparisons, March 2026 – November 2026. https://resumeatlas.io/resume-insights
 ```
 
 For the parsing benchmark:
 
 ```
-ResumeAtlas, "ATS Parsing Benchmark" (2026-09-20). 218 resumes, June 2026 – September 2026. https://resumeatlas.io/ats-resume-parsing-benchmark
+ResumeAtlas, "ATS Parsing Benchmark" (2026-11-11). 462 resumes, June 2026 – November 2026. https://resumeatlas.io/ats-resume-parsing-benchmark
 ```
 
 <!-- /GENERATED -->

@@ -17,10 +17,10 @@ about one bullet in twenty.
 | Measure | Value |
 | --- | --- |
 | Median bullet points per resume | **42** |
-| Median share of those bullets containing a measurable result | **4.7%** |
-| Resumes with no quantified bullet anywhere | **27.4%** |
+| Median share of those bullets containing a measurable result | **4.6%** |
+| Resumes with no quantified bullet anywhere | **27.5%** |
 
-*n = 2,075, June 2026 – November 2026.*
+*n = 2,362, June 2026 – November 2026.*
 
 <!-- /GENERATED -->
 
@@ -31,13 +31,13 @@ the bottom:
 
 | Share of bullets quantified | Resumes | % of sample |
 | --- | --- | --- |
-| 0–10% | 1,397 | 67.3% |
-| 10–20% | 363 | 17.5% |
-| 20–30% | 158 | 7.6% |
-| 30–40% | 103 | 5% |
-| 40%+ | 54 | 2.6% |
+| 0–10% | 1,611 | 68.2% |
+| 10–20% | 408 | 17.3% |
+| 20–30% | 177 | 7.5% |
+| 30–40% | 106 | 4.5% |
+| 40%+ | 60 | 2.5% |
 
-*n = 2,075, June 2026 – November 2026.*
+*n = 2,362, June 2026 – November 2026.*
 
 <!-- /GENERATED -->
 

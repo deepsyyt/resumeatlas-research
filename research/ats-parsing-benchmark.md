@@ -21,13 +21,13 @@ file formats that most resume advice focuses on.
 
 | Measure | Value |
 | --- | --- |
-| Resumes tested | **218** |
-| Submissions seen | 322 |
-| Median analyser score (0–100) | **84** |
-| Scoring below 70 | 16.1% |
-| Recognised all three core sections | **60.6%** |
+| Resumes tested | **462** |
+| Submissions seen | 624 |
+| Median analyser score (0–100) | **95** |
+| Scoring below 70 | 32.9% |
+| Recognised all three core sections | **71.9%** |
 
-*n = 218, June 2026 – September 2026.* Snapshot 2026-09-20.
+*n = 462, June 2026 – November 2026.* Snapshot 2026-11-11.
 
 > These are resumes real people submitted to ResumeAtlas between the dates above, run through ResumeAtlas's own ATS-parse analyzer. The sample is small, skews toward software, data and engineering roles, and covers signed-in users only. Treat it as a directional ResumeAtlas study, not a definitive measure of every resume or every ATS.
 
@@ -43,20 +43,20 @@ means it could not be reliably recovered.
 
 | Check | Pass | Warn | Fail | Fails when |
 | --- | --- | --- | --- | --- |
-| Bullet structure ⚠️ | 57.8% | 3.2% | 39% | **Confounded — excluded from interpretation.** Dense paragraphs with no bullet markers |
-| Tables & columns | 59.2% | 22% | 18.8% | Two-column layouts and tables for core content |
-| Section detection | 60.6% | 23.4% | 16.1% | Creative headings like “My Journey” or “Toolbox” |
-| Icons & graphics | 71.6% | 9.2% | 19.3% | Contact icons, emoji, and decorative glyphs |
-| Skills | 72.9% | 4.1% | 22.9% | Skill grids, rating bars, or column layouts |
-| Work experience | 74.3% | 14.7% | 11% | Roles merged or missing title/date pairing |
-| Education | 74.3% | 25.7% | 0% | Degrees buried in prose or unlabeled sections |
-| Dates | 90.8% | 2.3% | 6.9% | Mixed styles, “’21-’23”, or dates in graphics |
-| Name | 92.2% | 0% | 7.8% | Name inside a header band, logo, or image |
-| Headers & footers | 92.2% | 7.8% | 0% | Name/email/phone trapped in header or footer bands |
-| Phone | 93.1% | 6.9% | 0% | Number split across table cells or stylized |
-| Email | 95% | 0% | 5% | Email shown only as an icon or in a graphic |
+| Work experience | 73.6% | 9.1% | 17.1% | Roles merged or missing title/date pairing |
+| Tables & columns | 74% | 11.7% | 14.1% | Text merged across columns or cells, or entries separated from their dates |
+| Section detection | 83.1% | 16.7% | 0% | Content left under no heading the parser recognizes |
+| Icons & graphics | 89.6% | 6.1% | 4.1% | Contact icons, emoji, decorative glyphs, or text broken into fragments |
+| Name | 89.8% | 0% | 10% | Name inside a header band, logo, or image |
+| Headers & footers | 90.7% | 9.1% | 0% | Name/email/phone, or a whole section, only in a header, footer or text box the extraction dropped |
+| Dates | 92.6% | 7.1% | 0% | Mixed styles, “’21-’23”, or dates in graphics |
+| Phone | 93.5% | 6.3% | 0% | Number split across table cells or stylized |
+| Email | 95.7% | 0% | 4.1% | Email shown only as an icon or in a graphic |
+| Skills | 98.1% | 1.7% | 0% | A Skills heading whose items did not extract (grids, rating bars) |
+| Education | 98.7% | 1.1% | 0% | An Education heading with nothing readable under it |
+| Bullet structure ⚠️ | 99.8% | 0% | 0% | **Confounded — excluded from interpretation.** Not scored: missing bullet symbols are not an extraction failure |
 
-Sorted worst-performing first. *n = 218, June 2026 – September 2026.*
+Sorted worst-performing first. *n = 462, June 2026 – November 2026.*
 
 <!-- /GENERATED -->
 
@@ -66,13 +66,13 @@ Sorted worst-performing first. *n = 218, June 2026 – September 2026.*
 
 | Field | Absent from parsed output |
 | --- | --- |
-| Name | 7.8% |
-| Email | 5% |
-| Phone | 6.9% |
-| Location | 46.3% |
-| LinkedIn | 62.8% |
+| Name | 10.2% |
+| Email | 4.3% |
+| Phone | 6.5% |
+| Location | 54.8% |
+| LinkedIn | 60.8% |
 
-*n = 218, June 2026 – September 2026.* “Absent” cannot be distinguished from “never present in the resume”.
+*n = 462, June 2026 – November 2026.* “Absent” cannot be distinguished from “never present in the resume”.
 
 <!-- /GENERATED -->
 
@@ -82,11 +82,11 @@ Sorted worst-performing first. *n = 218, June 2026 – September 2026.*
 
 | Core sections recognised | Share of resumes |
 | --- | --- |
-| All three | **60.6%** |
-| Two | 23.4% |
-| One or none | 16.1% |
+| All three | **71.9%** |
+| Two | 16.7% |
+| One or none | 11.5% |
 
-*n = 218, June 2026 – September 2026.*
+*n = 462, June 2026 – November 2026.*
 
 <!-- /GENERATED -->
 

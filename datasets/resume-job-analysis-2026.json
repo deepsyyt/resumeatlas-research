@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-11",
-  "analysisCount": 3218,
+  "generatedAt": "2026-11-25",
+  "analysisCount": 3522,
   "windowStart": "2026-03-26",
-  "windowEnd": "2026-11-10",
+  "windowEnd": "2026-11-25",
   "medianKeywordCoverage": 80,
   "medianAtsScore": 80,
   "atsScoreDistribution": {
@@ -12,10 +12,10 @@
     "atLeast85Share": 37.8
   },
   "bulletsPerJob": {
-    "resumeSampleSize": 407,
-    "jobSampleSize": 1663,
+    "resumeSampleSize": 467,
+    "jobSampleSize": 1979,
     "windowStart": "2026-09-13",
-    "windowEnd": "2026-11-10",
+    "windowEnd": "2026-11-25",
     "medianBulletsPerJob": 1,
     "medianMostRecentRole": 8,
     "medianOlderRoles": 1,
@@ -23,32 +23,32 @@
       {
         "lo": 1,
         "hi": 2,
-        "count": 1094,
-        "share": 65.8
+        "count": 1320,
+        "share": 66.7
       },
       {
         "lo": 3,
         "hi": 4,
-        "count": 65,
-        "share": 3.9
+        "count": 76,
+        "share": 3.8
       },
       {
         "lo": 5,
         "hi": 6,
-        "count": 188,
-        "share": 11.3
+        "count": 211,
+        "share": 10.7
       },
       {
         "lo": 7,
         "hi": 8,
-        "count": 65,
-        "share": 3.9
+        "count": 79,
+        "share": 4
       },
       {
         "lo": 9,
         "hi": null,
-        "count": 251,
-        "share": 15.1
+        "count": 293,
+        "share": 14.8
       }
     ]
   },
@@ -147,9 +147,9 @@
       "atLeast85Share": 37.8
     },
     "match": {
-      "sampleSize": 3204,
+      "sampleSize": 3508,
       "windowStart": "2026-03-26",
-      "windowEnd": "2026-11-10",
+      "windowEnd": "2026-11-25",
       "median": 80,
       "p25": 57,
       "p75": 100,
@@ -157,565 +157,565 @@
         {
           "lo": 0,
           "hi": 9,
-          "count": 99,
-          "share": 3.1,
+          "count": 112,
+          "share": 3.2,
           "atOrAboveShare": 100
         },
         {
           "lo": 10,
           "hi": 19,
-          "count": 58,
-          "share": 1.8,
-          "atOrAboveShare": 96.9
+          "count": 68,
+          "share": 1.9,
+          "atOrAboveShare": 96.8
         },
         {
           "lo": 20,
           "hi": 29,
-          "count": 92,
-          "share": 2.9,
-          "atOrAboveShare": 95.1
+          "count": 106,
+          "share": 3,
+          "atOrAboveShare": 94.9
         },
         {
           "lo": 30,
           "hi": 39,
-          "count": 136,
-          "share": 4.2,
-          "atOrAboveShare": 92.2
+          "count": 153,
+          "share": 4.4,
+          "atOrAboveShare": 91.8
         },
         {
           "lo": 40,
           "hi": 49,
-          "count": 153,
-          "share": 4.8,
-          "atOrAboveShare": 88
+          "count": 175,
+          "share": 5,
+          "atOrAboveShare": 87.5
         },
         {
           "lo": 50,
           "hi": 59,
-          "count": 312,
+          "count": 342,
           "share": 9.7,
-          "atOrAboveShare": 83.2
+          "atOrAboveShare": 82.5
         },
         {
           "lo": 60,
           "hi": 69,
-          "count": 344,
-          "share": 10.7,
-          "atOrAboveShare": 73.5
+          "count": 357,
+          "share": 10.2,
+          "atOrAboveShare": 72.7
         },
         {
           "lo": 70,
           "hi": 79,
-          "count": 368,
-          "share": 11.5,
-          "atOrAboveShare": 62.7
+          "count": 396,
+          "share": 11.3,
+          "atOrAboveShare": 62.6
         },
         {
           "lo": 80,
           "hi": 89,
-          "count": 426,
-          "share": 13.3,
-          "atOrAboveShare": 51.2
+          "count": 448,
+          "share": 12.8,
+          "atOrAboveShare": 51.3
         },
         {
           "lo": 90,
           "hi": 100,
-          "count": 1216,
-          "share": 38,
-          "atOrAboveShare": 38
+          "count": 1351,
+          "share": 38.5,
+          "atOrAboveShare": 38.5
         }
       ],
       "atOrAbove": {
-        "60": 73.5,
-        "65": 68.9,
-        "70": 62.7,
-        "75": 57.9,
-        "80": 51.2,
-        "85": 44.7,
-        "90": 38,
-        "95": 31.6
+        "60": 72.7,
+        "65": 68.4,
+        "70": 62.6,
+        "75": 57.8,
+        "80": 51.3,
+        "85": 45.2,
+        "90": 38.5,
+        "95": 32.2
       },
-      "below70Share": 37.3,
-      "mid70to84Share": 18,
-      "atLeast85Share": 44.7
+      "below70Share": 37.4,
+      "mid70to84Share": 17.4,
+      "atLeast85Share": 45.2
     }
   },
-  "distinctMissingTerms": 9885,
+  "distinctMissingTerms": 10331,
   "topMissing": [
     {
       "term": "AWS",
-      "count": 119,
-      "share": 3.7
+      "count": 124,
+      "share": 3.5
     },
     {
       "term": "Kubernetes",
       "count": 108,
-      "share": 3.4
+      "share": 3.1
     },
     {
       "term": "Python",
-      "count": 103,
-      "share": 3.2
+      "count": 108,
+      "share": 3.1
     },
     {
       "term": "Angular",
       "count": 102,
-      "share": 3.2
+      "share": 2.9
     },
     {
       "term": "Docker",
-      "count": 60,
-      "share": 1.9
-    },
-    {
-      "term": "Power BI",
-      "count": 58,
+      "count": 63,
       "share": 1.8
     },
     {
+      "term": "Power BI",
+      "count": 63,
+      "share": 1.8
+    },
+    {
+      "term": "Stakeholder management",
+      "count": 59,
+      "share": 1.7
+    },
+    {
       "term": "SQL",
-      "count": 56,
+      "count": 59,
       "share": 1.7
     },
     {
       "term": "Azure",
-      "count": 54,
-      "share": 1.7
+      "count": 56,
+      "share": 1.6
     },
     {
       "term": "GCP",
       "count": 54,
-      "share": 1.7
-    },
-    {
-      "term": "Stakeholder management",
-      "count": 51,
-      "share": 1.6
-    },
-    {
-      "term": "C++",
-      "count": 48,
       "share": 1.5
     },
     {
       "term": "Java",
-      "count": 46,
+      "count": 50,
+      "share": 1.4
+    },
+    {
+      "term": "Excel",
+      "count": 50,
       "share": 1.4
     },
     {
       "term": "CI/CD",
-      "count": 45,
+      "count": 49,
+      "share": 1.4
+    },
+    {
+      "term": "Team leadership",
+      "count": 49,
+      "share": 1.4
+    },
+    {
+      "term": "C++",
+      "count": 48,
       "share": 1.4
     },
     {
       "term": "Snowflake",
-      "count": 44,
-      "share": 1.4
-    },
-    {
-      "term": "Tableau",
-      "count": 41,
+      "count": 45,
       "share": 1.3
     },
     {
-      "term": "Team leadership",
-      "count": 40,
-      "share": 1.2
+      "term": "Communication skills",
+      "count": 45,
+      "share": 1.3
     },
     {
       "term": "Communication",
-      "count": 40,
+      "count": 45,
+      "share": 1.3
+    },
+    {
+      "term": "Data analysis",
+      "count": 43,
       "share": 1.2
     },
     {
-      "term": "Excel",
-      "count": 39,
+      "term": "Tableau",
+      "count": 43,
       "share": 1.2
-    },
-    {
-      "term": "Kafka",
-      "count": 38,
-      "share": 1.2
-    },
-    {
-      "term": "Risk management",
-      "count": 37,
-      "share": 1.1
     }
   ],
   "topMatched": [
     {
       "term": "Python",
-      "count": 690,
-      "share": 21.4
+      "count": 729,
+      "share": 20.7
     },
     {
       "term": "SQL",
-      "count": 635,
-      "share": 19.7
+      "count": 669,
+      "share": 19
     },
     {
       "term": "Communication",
-      "count": 491,
-      "share": 15.3
+      "count": 528,
+      "share": 15
     },
     {
       "term": "Cross-functional collaboration",
-      "count": 377,
-      "share": 11.7
+      "count": 403,
+      "share": 11.4
     },
     {
       "term": "GIT",
-      "count": 362,
-      "share": 11.2
-    },
-    {
-      "term": "Problem-solving",
-      "count": 340,
+      "count": 375,
       "share": 10.6
     },
     {
+      "term": "Problem-solving",
+      "count": 371,
+      "share": 10.5
+    },
+    {
       "term": "Stakeholder management",
-      "count": 335,
-      "share": 10.4
+      "count": 363,
+      "share": 10.3
     },
     {
       "term": "Communication skills",
-      "count": 325,
-      "share": 10.1
+      "count": 360,
+      "share": 10.2
     },
     {
       "term": "Problem solving",
-      "count": 303,
-      "share": 9.4
+      "count": 328,
+      "share": 9.3
     },
     {
       "term": "Team leadership",
-      "count": 285,
-      "share": 8.9
+      "count": 319,
+      "share": 9.1
     },
     {
       "term": "JavaScript",
-      "count": 271,
-      "share": 8.4
+      "count": 286,
+      "share": 8.1
     },
     {
       "term": "C#",
-      "count": 270,
-      "share": 8.4
+      "count": 271,
+      "share": 7.7
     }
   ],
   "medianResumeYears": 4,
-  "medianRequiredYears": 4,
+  "medianRequiredYears": 3,
   "medianExperienceGap": 1,
-  "experienceGapSampleSize": 1696,
+  "experienceGapSampleSize": 1844,
   "medianMissingSkills": 4,
-  "missingSkillsSampleSize": 3218,
+  "missingSkillsSampleSize": 3522,
   "medianWeakSkills": 3,
-  "weakSkillsSampleSize": 2085,
+  "weakSkillsSampleSize": 2389,
   "topWeak": [
     {
       "term": "Python",
-      "count": 109,
-      "share": 3.4
-    },
-    {
-      "term": "SQL",
-      "count": 104,
+      "count": 114,
       "share": 3.2
     },
     {
       "term": "Stakeholder management",
-      "count": 103,
+      "count": 111,
       "share": 3.2
     },
     {
-      "term": "Communication",
-      "count": 95,
+      "term": "SQL",
+      "count": 107,
       "share": 3
     },
     {
       "term": "Team leadership",
-      "count": 93,
+      "count": 102,
       "share": 2.9
     },
     {
-      "term": "AWS",
-      "count": 74,
-      "share": 2.3
+      "term": "Communication",
+      "count": 100,
+      "share": 2.8
     },
     {
-      "term": "Cross-functional collaboration",
-      "count": 70,
+      "term": "AWS",
+      "count": 79,
       "share": 2.2
     },
     {
-      "term": "Problem solving",
-      "count": 65,
-      "share": 2
+      "term": "Communication skills",
+      "count": 75,
+      "share": 2.1
     },
     {
-      "term": "Communication skills",
-      "count": 63,
-      "share": 2
+      "term": "Cross-functional collaboration",
+      "count": 74,
+      "share": 2.1
+    },
+    {
+      "term": "Problem solving",
+      "count": 74,
+      "share": 2.1
     },
     {
       "term": "Mentoring",
-      "count": 59,
-      "share": 1.8
+      "count": 61,
+      "share": 1.7
     },
     {
       "term": "Cross-functional leadership",
       "count": 57,
-      "share": 1.8
+      "share": 1.6
     },
     {
-      "term": "A/b testing",
-      "count": 47,
-      "share": 1.5
+      "term": "Attention to detail",
+      "count": 50,
+      "share": 1.4
     }
   ],
   "requiredVsPreferred": {
-    "sampleSize": 2274,
-    "requiredShare": 81,
-    "preferredShare": 19
+    "sampleSize": 2465,
+    "requiredShare": 82,
+    "preferredShare": 18
   },
   "bulletEvidence": {
-    "sampleSize": 2075,
+    "sampleSize": 2362,
     "windowStart": "2026-06-08",
-    "windowEnd": "2026-11-10",
+    "windowEnd": "2026-11-25",
     "medianBullets": 42,
-    "medianQuantifiedShare": 4.7,
-    "zeroQuantifiedShare": 27.4,
+    "medianQuantifiedShare": 4.6,
+    "zeroQuantifiedShare": 27.5,
     "quantifiedShareBuckets": [
       {
         "lo": 0,
         "hi": 10,
-        "count": 1397
+        "count": 1611
       },
       {
         "lo": 10,
         "hi": 20,
-        "count": 363
+        "count": 408
       },
       {
         "lo": 20,
         "hi": 30,
-        "count": 158
+        "count": 177
       },
       {
         "lo": 30,
         "hi": 40,
-        "count": 103
+        "count": 106
       },
       {
         "lo": 40,
         "hi": 101,
-        "count": 54
+        "count": 60
       }
     ]
   },
   "verdictSplit": {
-    "sampleSize": 2132,
+    "sampleSize": 2436,
     "windowStart": "2026-06-19",
-    "windowEnd": "2026-11-10",
+    "windowEnd": "2026-11-25",
     "verdicts": [
       {
         "verdict": "apply",
-        "count": 941,
-        "share": 44.1,
+        "count": 1121,
+        "share": 46,
         "medianShortlistPct": 72
       },
       {
         "verdict": "optimize_first",
-        "count": 815,
-        "share": 38.2,
+        "count": 899,
+        "share": 36.9,
         "medianShortlistPct": 42
       },
       {
         "verdict": "skip",
-        "count": 376,
-        "share": 17.6,
+        "count": 416,
+        "share": 17.1,
         "medianShortlistPct": 12
       }
     ]
   },
   "roleCoverage": {
-    "rolesSeen": 1086,
-    "rowsWithRole": 1895,
+    "rolesSeen": 1241,
+    "rowsWithRole": 2191,
     "minSampleForPublication": 30,
     "roles": [
       {
         "role": "Software engineer",
-        "sampleSize": 66,
-        "medianAtsScore": 80,
-        "medianKeywordCoverage": 80,
+        "sampleSize": 77,
+        "medianAtsScore": 83,
+        "medianKeywordCoverage": 83,
         "topMissing": [
           {
             "term": "Java",
             "count": 9,
-            "share": 13.6
+            "share": 11.7
+          },
+          {
+            "term": "CI/CD",
+            "count": 8,
+            "share": 10.4
           },
           {
             "term": "SQL",
             "count": 8,
-            "share": 12.1
-          },
-          {
-            "term": "CI/CD",
-            "count": 7,
-            "share": 10.6
+            "share": 10.4
           },
           {
             "term": "Kubernetes",
             "count": 7,
-            "share": 10.6
+            "share": 9.1
           },
           {
             "term": "C++",
             "count": 7,
-            "share": 10.6
+            "share": 9.1
+          },
+          {
+            "term": "Debugging",
+            "count": 6,
+            "share": 7.8
           },
           {
             "term": "Code reviews",
             "count": 6,
-            "share": 9.1
+            "share": 7.8
           },
           {
             "term": "Microservices",
             "count": 5,
-            "share": 7.6
+            "share": 6.5
           },
           {
             "term": "AWS",
             "count": 4,
-            "share": 6.1
+            "share": 5.2
           },
           {
             "term": "Docker",
             "count": 4,
-            "share": 6.1
-          },
-          {
-            "term": "Scalability",
-            "count": 4,
-            "share": 6.1
+            "share": 5.2
           }
         ]
       },
       {
         "role": "Data analyst",
-        "sampleSize": 47,
+        "sampleSize": 53,
         "medianAtsScore": 75,
         "medianKeywordCoverage": 75,
         "topMissing": [
           {
             "term": "Tableau",
-            "count": 7,
-            "share": 14.9
+            "count": 8,
+            "share": 15.1
           },
           {
             "term": "Communication",
             "count": 7,
-            "share": 14.9
+            "share": 13.2
+          },
+          {
+            "term": "Power BI",
+            "count": 6,
+            "share": 11.3
           },
           {
             "term": "SQL",
             "count": 6,
-            "share": 12.8
+            "share": 11.3
           },
           {
-            "term": "Power BI",
+            "term": "Statistical analysis",
             "count": 5,
-            "share": 10.6
+            "share": 9.4
           },
           {
             "term": "Python",
             "count": 4,
-            "share": 8.5
-          },
-          {
-            "term": "Statistical analysis",
-            "count": 4,
-            "share": 8.5
+            "share": 7.5
           },
           {
             "term": "Communication skills",
             "count": 4,
-            "share": 8.5
+            "share": 7.5
           },
           {
             "term": "Data governance",
             "count": 3,
-            "share": 6.4
+            "share": 5.7
           },
           {
             "term": "Project management",
             "count": 3,
-            "share": 6.4
+            "share": 5.7
           },
           {
             "term": "Data visualization",
             "count": 3,
-            "share": 6.4
+            "share": 5.7
           }
         ]
       },
       {
         "role": "Project manager",
-        "sampleSize": 32,
+        "sampleSize": 34,
         "medianAtsScore": 88,
         "medianKeywordCoverage": 88,
         "topMissing": [
           {
             "term": "Azure",
             "count": 4,
-            "share": 12.5
+            "share": 11.8
           },
           {
             "term": "Risk management",
             "count": 3,
-            "share": 9.4
+            "share": 8.8
+          },
+          {
+            "term": "Team leadership",
+            "count": 3,
+            "share": 8.8
           },
           {
             "term": "Asana",
             "count": 2,
-            "share": 6.3
+            "share": 5.9
           },
           {
             "term": "REST APIs",
             "count": 2,
-            "share": 6.3
+            "share": 5.9
           },
           {
             "term": "Distributed team management",
             "count": 2,
-            "share": 6.3
+            "share": 5.9
           },
           {
             "term": "Scope management",
             "count": 2,
-            "share": 6.3
+            "share": 5.9
           },
           {
             "term": "Budget management",
             "count": 2,
-            "share": 6.3
+            "share": 5.9
           },
           {
             "term": "Cross-functional collaboration",
             "count": 2,
-            "share": 6.3
+            "share": 5.9
           },
           {
             "term": "AWS",
             "count": 2,
-            "share": 6.3
-          },
-          {
-            "term": "Team leadership",
-            "count": 2,
-            "share": 6.3
+            "share": 5.9
           }
         ]
       }
@@ -724,28 +724,28 @@
   "categorySplit": [
     {
       "category": "Languages & frameworks",
-      "missingShare": 27.5,
-      "matchedShare": 27.2
+      "missingShare": 27.2,
+      "matchedShare": 27.1
     },
     {
       "category": "Cloud & infrastructure",
-      "missingShare": 27,
-      "matchedShare": 11.5
+      "missingShare": 26.5,
+      "matchedShare": 11.3
     },
     {
       "category": "Data & databases",
-      "missingShare": 21.4,
-      "matchedShare": 20.9
-    },
-    {
-      "category": "CI/CD & tooling",
-      "missingShare": 12.6,
-      "matchedShare": 12.8
+      "missingShare": 21.3,
+      "matchedShare": 20.8
     },
     {
       "category": "Ways of working",
-      "missingShare": 11.6,
-      "matchedShare": 27.6
+      "missingShare": 12.7,
+      "matchedShare": 28.2
+    },
+    {
+      "category": "CI/CD & tooling",
+      "missingShare": 12.4,
+      "matchedShare": 12.6
     }
   ],
   "sampleCaveat": "These are resume-vs-job-description analyses run on ResumeAtlas, not a survey of all resumes. The sample skews toward software, data and engineering roles, so the specific tools below reflect those postings more than hiring overall."

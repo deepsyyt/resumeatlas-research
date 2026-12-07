@@ -9,6 +9,7 @@ the data shows, what it means, and — explicitly — what it does not show.
 | [Resume–job alignment](resume-job-alignment.md) | How well do real resumes match the specific postings they are sent to? |
 | [Skill gap analysis](skill-gap-analysis.md) | Which required skills are most often absent from resumes? |
 | [ATS parsing benchmark](ats-parsing-benchmark.md) | Which parts of a resume break when it is read as a machine-readable document? |
+| [Resume length](resume-length.md) | How long are real resumes, and does length vary by career stage and country? |
 
 ## A note on how to read these
 

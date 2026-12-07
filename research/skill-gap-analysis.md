@@ -16,12 +16,12 @@ overwhelmingly *required* skills rather than nice-to-haves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct skill terms appearing as a gap | **9,885** |
+| Distinct skill terms appearing as a gap | **10,331** |
 | Median required skills missing per resume | **4** |
 | Median skills named but not evidenced | **3** |
-| Share of gaps that were required, not preferred | **81%** |
+| Share of gaps that were required, not preferred | **82%** |
 
-*n = 3,218, March 2026 – November 2026.*
+*n = 3,522, March 2026 – November 2026.*
 
 <!-- /GENERATED -->
 
@@ -31,10 +31,10 @@ overwhelmingly *required* skills rather than nice-to-haves.
 
 | Framing in the posting | Share of all gaps |
 | --- | --- |
-| **Required** | **81%** |
-| Preferred / nice to have | 19% |
+| **Required** | **82%** |
+| Preferred / nice to have | 18% |
 
-*n = 2,274, March 2026 – November 2026.*
+*n = 2,465, March 2026 – November 2026.*
 
 <!-- /GENERATED -->
 
@@ -49,28 +49,28 @@ posting listed as necessary.
 
 | # | Skill | Analyses missing it | Share of all analyses |
 | --- | --- | --- | --- |
-| 1 | AWS | 119 | 3.7% |
-| 2 | Kubernetes | 108 | 3.4% |
-| 3 | Python | 103 | 3.2% |
-| 4 | Angular | 102 | 3.2% |
-| 5 | Docker | 60 | 1.9% |
-| 6 | Power BI | 58 | 1.8% |
-| 7 | SQL | 56 | 1.7% |
-| 8 | Azure | 54 | 1.7% |
-| 9 | GCP | 54 | 1.7% |
-| 10 | Stakeholder management | 51 | 1.6% |
-| 11 | C++ | 48 | 1.5% |
-| 12 | Java | 46 | 1.4% |
-| 13 | CI/CD | 45 | 1.4% |
-| 14 | Snowflake | 44 | 1.4% |
-| 15 | Tableau | 41 | 1.3% |
-| 16 | Team leadership | 40 | 1.2% |
-| 17 | Communication | 40 | 1.2% |
-| 18 | Excel | 39 | 1.2% |
-| 19 | Kafka | 38 | 1.2% |
-| 20 | Risk management | 37 | 1.1% |
+| 1 | AWS | 124 | 3.5% |
+| 2 | Kubernetes | 108 | 3.1% |
+| 3 | Python | 108 | 3.1% |
+| 4 | Angular | 102 | 2.9% |
+| 5 | Docker | 63 | 1.8% |
+| 6 | Power BI | 63 | 1.8% |
+| 7 | Stakeholder management | 59 | 1.7% |
+| 8 | SQL | 59 | 1.7% |
+| 9 | Azure | 56 | 1.6% |
+| 10 | GCP | 54 | 1.5% |
+| 11 | Java | 50 | 1.4% |
+| 12 | Excel | 50 | 1.4% |
+| 13 | CI/CD | 49 | 1.4% |
+| 14 | Team leadership | 49 | 1.4% |
+| 15 | C++ | 48 | 1.4% |
+| 16 | Snowflake | 45 | 1.3% |
+| 17 | Communication skills | 45 | 1.3% |
+| 18 | Communication | 45 | 1.3% |
+| 19 | Data analysis | 43 | 1.2% |
+| 20 | Tableau | 43 | 1.2% |
 
-*n = 3,218, March 2026 – November 2026.* Share is of **all analyses**, not of all gaps.
+*n = 3,522, March 2026 – November 2026.* Share is of **all analyses**, not of all gaps.
 
 <!-- /GENERATED -->
 
@@ -86,20 +86,20 @@ For contrast, the skills resumes reliably *do* carry:
 
 | # | Skill | Analyses matching it | Share of all analyses |
 | --- | --- | --- | --- |
-| 1 | Python | 690 | 21.4% |
-| 2 | SQL | 635 | 19.7% |
-| 3 | Communication | 491 | 15.3% |
-| 4 | Cross-functional collaboration | 377 | 11.7% |
-| 5 | GIT | 362 | 11.2% |
-| 6 | Problem-solving | 340 | 10.6% |
-| 7 | Stakeholder management | 335 | 10.4% |
-| 8 | Communication skills | 325 | 10.1% |
-| 9 | Problem solving | 303 | 9.4% |
-| 10 | Team leadership | 285 | 8.9% |
-| 11 | JavaScript | 271 | 8.4% |
-| 12 | C# | 270 | 8.4% |
+| 1 | Python | 729 | 20.7% |
+| 2 | SQL | 669 | 19% |
+| 3 | Communication | 528 | 15% |
+| 4 | Cross-functional collaboration | 403 | 11.4% |
+| 5 | GIT | 375 | 10.6% |
+| 6 | Problem-solving | 371 | 10.5% |
+| 7 | Stakeholder management | 363 | 10.3% |
+| 8 | Communication skills | 360 | 10.2% |
+| 9 | Problem solving | 328 | 9.3% |
+| 10 | Team leadership | 319 | 9.1% |
+| 11 | JavaScript | 286 | 8.1% |
+| 12 | C# | 271 | 7.7% |
 
-*n = 3,218, March 2026 – November 2026.*
+*n = 3,522, March 2026 – November 2026.*
 
 <!-- /GENERATED -->
 
@@ -113,13 +113,13 @@ comparing each category's share of all **missing** skills against its share of a
 
 | Category | Share of all *missing* skills | Share of all *matched* skills | Direction |
 | --- | --- | --- | --- |
-| Languages & frameworks | 27.5% | 27.2% | Roughly balanced |
-| Cloud & infrastructure | 27% | 11.5% | **Over-represented among gaps** |
-| Data & databases | 21.4% | 20.9% | Roughly balanced |
-| CI/CD & tooling | 12.6% | 12.8% | Roughly balanced |
-| Ways of working | 11.6% | 27.6% | Over-represented among matches |
+| Languages & frameworks | 27.2% | 27.1% | Roughly balanced |
+| Cloud & infrastructure | 26.5% | 11.3% | **Over-represented among gaps** |
+| Data & databases | 21.3% | 20.8% | Roughly balanced |
+| Ways of working | 12.7% | 28.2% | Over-represented among matches |
+| CI/CD & tooling | 12.4% | 12.6% | Roughly balanced |
 
-*n = 3,218, March 2026 – November 2026.* Terms outside the explicit category lists fall into “Other” and are excluded here.
+*n = 3,522, March 2026 – November 2026.* Terms outside the explicit category lists fall into “Other” and are excluded here.
 
 <!-- /GENERATED -->
 
@@ -142,20 +142,20 @@ anywhere in its experience bullets:
 
 | # | Skill named but not evidenced | Analyses | Share of all analyses |
 | --- | --- | --- | --- |
-| 1 | Python | 109 | 3.4% |
-| 2 | SQL | 104 | 3.2% |
-| 3 | Stakeholder management | 103 | 3.2% |
-| 4 | Communication | 95 | 3% |
-| 5 | Team leadership | 93 | 2.9% |
-| 6 | AWS | 74 | 2.3% |
-| 7 | Cross-functional collaboration | 70 | 2.2% |
-| 8 | Problem solving | 65 | 2% |
-| 9 | Communication skills | 63 | 2% |
-| 10 | Mentoring | 59 | 1.8% |
-| 11 | Cross-functional leadership | 57 | 1.8% |
-| 12 | A/b testing | 47 | 1.5% |
+| 1 | Python | 114 | 3.2% |
+| 2 | Stakeholder management | 111 | 3.2% |
+| 3 | SQL | 107 | 3% |
+| 4 | Team leadership | 102 | 2.9% |
+| 5 | Communication | 100 | 2.8% |
+| 6 | AWS | 79 | 2.2% |
+| 7 | Communication skills | 75 | 2.1% |
+| 8 | Cross-functional collaboration | 74 | 2.1% |
+| 9 | Problem solving | 74 | 2.1% |
+| 10 | Mentoring | 61 | 1.7% |
+| 11 | Cross-functional leadership | 57 | 1.6% |
+| 12 | Attention to detail | 50 | 1.4% |
 
-*n = 2,085, March 2026 – November 2026.*
+*n = 2,389, March 2026 – November 2026.*
 
 <!-- /GENERATED -->
 

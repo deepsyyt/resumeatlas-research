@@ -1,164 +1,211 @@
 {
-  "generatedAt": "2026-09-29",
-  "eventCount": 1037,
-  "rejectedRows": 0,
+  "generatedAt": "2026-11-25",
+  "eventCount": 6201,
+  "rejectedRows": 11,
   "minRows": 100,
   "minCutRows": 30,
   "countsByTool": {
-    "convert_ats": 289,
-    "parse_resume": 281,
-    "builder_generate": 40,
-    "ats_check": 286,
-    "builder_improve": 109,
-    "professional_summary": 8,
-    "tailor": 14,
-    "career_change": 4,
-    "keyword_scan": 6
+    "convert_ats": 2262,
+    "parse_resume": 1917,
+    "builder_generate": 225,
+    "ats_check": 1257,
+    "builder_improve": 311,
+    "professional_summary": 22,
+    "tailor": 169,
+    "career_change": 15,
+    "keyword_scan": 18,
+    "bullet_generator": 5
   },
   "resumeLength": {
-    "sampleSize": 286,
+    "sampleSize": 1257,
     "windowStart": "2026-09-21",
-    "windowEnd": "2026-09-29",
-    "medianWords": 491,
+    "windowEnd": "2026-11-25",
+    "medianWords": 543,
     "wordBuckets": {
-      "lt300": 5.9,
-      "w300to499": 44.8,
-      "w500to699": 26.9,
-      "w700to999": 16.1,
-      "ge1000": 6.3
+      "lt300": 6.8,
+      "w300to499": 35.3,
+      "w500to699": 27.4,
+      "w700to999": 21.2,
+      "ge1000": 9.2
     },
     "pdf": {
-      "sampleSize": 178,
-      "medianPages": 1,
-      "onePageShare": 53.9,
-      "twoPageShare": 36.5,
-      "threePlusShare": 9.6,
+      "sampleSize": 994,
+      "medianPages": 2,
+      "onePageShare": 48.3,
+      "twoPageShare": 41.4,
+      "threePlusShare": 10.3,
       "byPage": {
         "1": {
-          "count": 96,
-          "share": 53.9,
-          "medianWords": 409,
-          "medianScore": 87,
-          "parsedShare": 83.3
+          "count": 480,
+          "share": 48.3,
+          "medianWords": 430,
+          "medianScore": 88,
+          "parsedShare": 87.5
         },
         "2": {
-          "count": 65,
-          "share": 36.5,
-          "medianWords": 545,
-          "medianScore": 87,
-          "parsedShare": 92.3
+          "count": 412,
+          "share": 41.4,
+          "medianWords": 681,
+          "medianScore": 90,
+          "parsedShare": 88.8
         },
         "3": {
-          "count": 8,
-          "share": 4.5,
-          "medianWords": null,
-          "medianScore": null,
-          "parsedShare": null
+          "count": 59,
+          "share": 5.9,
+          "medianWords": 918,
+          "medianScore": 84,
+          "parsedShare": 89.8
         },
         "4+": {
-          "count": 9,
-          "share": 5.1,
-          "medianWords": null,
-          "medianScore": null,
-          "parsedShare": null
+          "count": 43,
+          "share": 4.3,
+          "medianWords": 1740,
+          "medianScore": 88,
+          "parsedShare": 81.4
         }
       }
     },
     "byCountry": {
       "US": {
-        "sampleSize": 49,
-        "share": 17.1,
-        "medianWords": 748,
-        "pdfSampleSize": 17,
-        "medianPages": null,
-        "onePageShare": null
+        "sampleSize": 223,
+        "share": 17.7,
+        "medianWords": 524,
+        "pdfSampleSize": 144,
+        "medianPages": 1,
+        "onePageShare": 66
       },
       "IN": {
-        "sampleSize": 58,
-        "share": 20.3,
-        "medianWords": 452,
-        "pdfSampleSize": 48,
+        "sampleSize": 265,
+        "share": 21.1,
+        "medianWords": 478,
+        "pdfSampleSize": 224,
         "medianPages": 1,
-        "onePageShare": 52.1
+        "onePageShare": 67.4
+      },
+      "DE": {
+        "sampleSize": 35,
+        "share": 2.8,
+        "medianWords": 616,
+        "pdfSampleSize": 30,
+        "medianPages": 2,
+        "onePageShare": 23.3
+      },
+      "CA": {
+        "sampleSize": 45,
+        "share": 3.6,
+        "medianWords": 648,
+        "pdfSampleSize": 32,
+        "medianPages": 2,
+        "onePageShare": 43.8
+      },
+      "FR": {
+        "sampleSize": 142,
+        "share": 11.3,
+        "medianWords": 627,
+        "pdfSampleSize": 133,
+        "medianPages": 2,
+        "onePageShare": 27.1
+      },
+      "AU": {
+        "sampleSize": 39,
+        "share": 3.1,
+        "medianWords": 624,
+        "pdfSampleSize": 31,
+        "medianPages": 2,
+        "onePageShare": 45.2
+      },
+      "TH": {
+        "sampleSize": 31,
+        "share": 2.5,
+        "medianWords": 1361,
+        "pdfSampleSize": 31,
+        "medianPages": 2,
+        "onePageShare": 3.2
       }
     },
     "byExperienceSpan": {
-      "0to2": null,
-      "3to7": {
-        "sampleSize": 79,
+      "0to2": {
+        "sampleSize": 62,
         "medianPages": 1,
-        "onePageShare": 75.9,
-        "twoPlusShare": 24.1,
-        "medianWords": 405
+        "onePageShare": 75.8,
+        "twoPlusShare": 24.2,
+        "medianWords": 427
+      },
+      "3to7": {
+        "sampleSize": 407,
+        "medianPages": 1,
+        "onePageShare": 62.2,
+        "twoPlusShare": 37.8,
+        "medianWords": 485
       },
       "8to15": {
-        "sampleSize": 58,
+        "sampleSize": 269,
         "medianPages": 2,
-        "onePageShare": 43.1,
-        "twoPlusShare": 56.9,
-        "medianWords": 547
+        "onePageShare": 45.4,
+        "twoPlusShare": 54.6,
+        "medianWords": 565
       },
       "16plus": {
-        "sampleSize": 32,
+        "sampleSize": 240,
         "medianPages": 2,
-        "onePageShare": 18.8,
-        "twoPlusShare": 81.3,
-        "medianWords": 661
+        "onePageShare": 19.2,
+        "twoPlusShare": 80.8,
+        "medianWords": 682
       }
     },
     "converterPdf": {
-      "sampleSize": 182,
+      "sampleSize": 1478,
       "medianPages": 2,
-      "onePageShare": 42.3
+      "onePageShare": 38
     }
   },
   "formatComparison": {
-    "sampleSize": 286,
+    "sampleSize": 1257,
     "windowStart": "2026-09-21",
-    "windowEnd": "2026-09-29",
+    "windowEnd": "2026-11-25",
     "byFormat": {
       "pdf": {
-        "sampleSize": 178,
-        "medianScore": 87,
-        "parsedShare": 85.4,
-        "allCoreSectionsShare": 66.9,
+        "sampleSize": 994,
+        "medianScore": 88,
+        "parsedShare": 87.9,
+        "allCoreSectionsShare": 63.8,
         "flagged": {
-          "name": 6.7,
-          "email": 0.6,
-          "phone": 1.1,
-          "sections": 33.1,
-          "experience": 24.2,
-          "dates": 6.2,
-          "skills": 23,
-          "education": 24.2,
-          "tables": 51.1,
-          "icons": 34.3,
-          "bullets": 27,
-          "headers": 7.3
+          "name": 5.6,
+          "email": 1.1,
+          "phone": 3.5,
+          "sections": 32.5,
+          "experience": 20.9,
+          "dates": 3.7,
+          "skills": 14.6,
+          "education": 16.2,
+          "tables": 50.6,
+          "icons": 21.8,
+          "bullets": 14.6,
+          "headers": 11
         }
       },
       "docx": {
-        "sampleSize": 108,
+        "sampleSize": 251,
         "medianScore": 87,
-        "parsedShare": 89.8,
-        "allCoreSectionsShare": 73.1,
+        "parsedShare": 88,
+        "allCoreSectionsShare": 70.5,
         "flagged": {
-          "name": 2.8,
-          "email": 1.9,
-          "phone": 1.9,
-          "sections": 26.9,
-          "experience": 24.1,
-          "dates": 6.5,
-          "skills": 29.6,
-          "education": 23.1,
-          "tables": 38.9,
-          "icons": 8.3,
-          "bullets": 93.5,
-          "headers": 0
+          "name": 3.2,
+          "email": 3.6,
+          "phone": 6,
+          "sections": 28.7,
+          "experience": 18.3,
+          "dates": 4.8,
+          "skills": 22.3,
+          "education": 21.5,
+          "tables": 32.3,
+          "icons": 7.6,
+          "bullets": 59,
+          "headers": 4
         }
       },
       "txt": {
-        "sampleSize": 0,
+        "sampleSize": 12,
         "medianScore": null,
         "parsedShare": null,
         "flagged": null
@@ -167,259 +214,528 @@
   },
   "skillsCount": {
     "windowStart": "2026-09-21",
-    "windowEnd": "2026-09-29",
+    "windowEnd": "2026-11-25",
     "uploaded": {
-      "sampleSize": 552,
-      "median": 22,
+      "sampleSize": 4085,
+      "median": 20,
       "buckets": {
-        "le5": 6,
-        "s6to10": 11.1,
-        "s11to15": 12.5,
-        "s16to20": 15.8,
-        "s21to30": 25.4,
-        "gt30": 29.3
+        "le5": 8.7,
+        "s6to10": 12.7,
+        "s11to15": 14.4,
+        "s16to20": 14.5,
+        "s21to30": 23,
+        "gt30": 26.7
       }
     },
     "checker": {
-      "sampleSize": 286,
-      "median": 18,
+      "sampleSize": 1257,
+      "median": 20,
       "buckets": {
-        "le5": 26.2,
-        "s6to10": 11.5,
-        "s11to15": 7,
-        "s16to20": 19.2,
-        "s21to30": 17.8,
-        "gt30": 18.2
+        "le5": 25.7,
+        "s6to10": 8.1,
+        "s11to15": 7.1,
+        "s16to20": 12.4,
+        "s21to30": 18.5,
+        "gt30": 28.2
       }
     },
-    "groupedShare": 47.4,
-    "builderByLevel": {}
-  },
-  "careerChanges": null,
-  "actionVerbs": {
-    "sampleSize": 0,
-    "improveSampleSize": 109,
-    "windowStart": "2026-09-21",
-    "windowEnd": "2026-09-29",
-    "generator": null,
-    "improve": {
-      "betterVerbs": null,
-      "addMetrics": null,
-      "byDirective": {
-        "ats-keywords": 41,
-        "add-metrics": 13,
-        "better-verbs": 5,
-        "suggest-skills": 6,
-        "more-ats": 25,
-        "more-technical": 3,
-        "shorter": 5,
-        "leadership": 7,
-        "stronger-impact": 4
+    "groupedShare": 44.1,
+    "builderByLevel": {
+      "mid": {
+        "sampleSize": 31,
+        "median": 6,
+        "buckets": {
+          "le5": 38.7,
+          "s6to10": 41.9,
+          "s11to15": 16.1,
+          "s16to20": 3.2,
+          "s21to30": 0,
+          "gt30": 0
+        }
       }
     }
   },
-  "tailoring": null,
+  "careerChanges": null,
+  "actionVerbs": {
+    "sampleSize": 5,
+    "improveSampleSize": 311,
+    "windowStart": "2026-09-21",
+    "windowEnd": "2026-11-24",
+    "generator": null,
+    "improve": {
+      "betterVerbs": null,
+      "addMetrics": {
+        "sampleSize": 40,
+        "hasNumberBeforeShare": 35,
+        "hasNumberAfterShare": 40
+      },
+      "byDirective": {
+        "ats-keywords": 113,
+        "add-metrics": 40,
+        "better-verbs": 9,
+        "suggest-skills": 22,
+        "more-ats": 80,
+        "more-technical": 12,
+        "shorter": 9,
+        "leadership": 12,
+        "stronger-impact": 12,
+        "custom": 2
+      }
+    }
+  },
+  "tailoring": {
+    "sampleSize": 169,
+    "windowStart": "2026-09-21",
+    "windowEnd": "2026-11-23",
+    "medianBulletsTouchedShare": 20.8,
+    "medianBulletsRewritten": 3,
+    "medianBulletsAdded": 0,
+    "medianTotalBullets": 15,
+    "medianMustHaves": 10,
+    "medianCoverageBefore": 50,
+    "medianCoverageAfter": 70,
+    "sectionsTouchedShare": {
+      "headline": 94.7,
+      "summary": 98.8,
+      "title": 84.6,
+      "bullet": 71.6,
+      "added": 42,
+      "skills": 39.6
+    },
+    "summaryRewrittenShare": 98.8,
+    "headlineChangedShare": 94.7,
+    "medianSkillsAdded": 0,
+    "medianOutputWordsDelta": 30,
+    "medianResumeWords": 520,
+    "medianJdWords": 393,
+    "unlockShare": 0
+  },
   "summaryLength": null,
   "keywordGaps": null,
   "jobDescriptions": {
-    "sampleSize": 177,
+    "sampleSize": 1401,
     "windowStart": "2026-09-21",
-    "windowEnd": "2026-09-29",
+    "windowEnd": "2026-11-25",
     "bySource": {
-      "analyze": 165,
-      "tailor": 12
+      "analyze": 1244,
+      "tailor": 157
     },
-    "medianWords": 395,
+    "medianWords": 403,
     "requiredYears": {
-      "statedShare": 42.9,
+      "statedShare": 44.2,
       "median": 3,
       "buckets": {
-        "y0to1": 27.6,
-        "y2to4": 46.1,
-        "y5to7": 13.2,
-        "y8plus": 13.2
+        "y0to1": 25.4,
+        "y2to4": 41.7,
+        "y5to7": 19.2,
+        "y8plus": 13.7
       }
     },
     "degree": {
-      "none": 32.2,
-      "bachelor": 49.2,
-      "master": 18.1,
-      "phd": 0.6
+      "none": 29.2,
+      "bachelor": 49.6,
+      "master": 19.8,
+      "phd": 1.4
     },
-    "degreeRequiredShare": 3.4,
+    "degreeRequiredShare": 3.3,
     "workMode": {
-      "onsite": 9.6,
-      "unspecified": 75.7,
-      "remote": 7.3,
-      "hybrid": 7.3
+      "onsite": 7.1,
+      "unspecified": 77,
+      "remote": 8.8,
+      "hybrid": 7.1
     },
     "employmentType": {
-      "unspecified": 71.2,
-      "internship": 9.6,
-      "contract": 9.6,
-      "full-time": 9.6
+      "unspecified": 72.3,
+      "internship": 9.9,
+      "contract": 8.5,
+      "full-time": 8.4,
+      "part-time": 0.9
     },
     "seniority": {
-      "unspecified": 71.2,
-      "lead": 6.8,
-      "junior": 4.5,
-      "intern": 4,
-      "manager": 7.3,
-      "senior": 5.1,
-      "executive": 0.6,
-      "director": 0.6
+      "unspecified": 69,
+      "lead": 6.6,
+      "junior": 5.1,
+      "intern": 4.2,
+      "manager": 8.7,
+      "senior": 3.5,
+      "executive": 1.1,
+      "director": 1.9
     },
     "visaSponsorship": {
-      "unspecified": 99.4,
-      "not-offered": 0.6
+      "unspecified": 97.9,
+      "not-offered": 0.9,
+      "offered": 1.1
     },
-    "salaryStatedShare": 6.2,
-    "salaryByCurrency": {},
+    "salaryStatedShare": 5.6,
+    "salaryByCurrency": {
+      "USD": {
+        "sampleSize": 45,
+        "medianMin": 88200,
+        "medianMax": 140000
+      }
+    },
     "medianTechTerms": 2,
     "topTechTerms": [
       {
         "key": "reporting",
-        "count": 54,
-        "share": 30.5
-      },
-      {
-        "key": "cross-functional",
-        "count": 40,
-        "share": 22.6
-      },
-      {
-        "key": "Excel",
-        "count": 32,
-        "share": 18.1
-      },
-      {
-        "key": "Python",
-        "count": 30,
-        "share": 16.9
-      },
-      {
-        "key": "SQL",
-        "count": 27,
-        "share": 15.3
-      },
-      {
-        "key": "analytics",
-        "count": 27,
-        "share": 15.3
-      },
-      {
-        "key": "monitoring",
-        "count": 25,
-        "share": 14.1
+        "count": 372,
+        "share": 26.6
       },
       {
         "key": "testing",
-        "count": 25,
+        "count": 280,
+        "share": 20
+      },
+      {
+        "key": "cross-functional",
+        "count": 241,
+        "share": 17.2
+      },
+      {
+        "key": "Python",
+        "count": 236,
+        "share": 16.8
+      },
+      {
+        "key": "monitoring",
+        "count": 221,
+        "share": 15.8
+      },
+      {
+        "key": "Excel",
+        "count": 220,
+        "share": 15.7
+      },
+      {
+        "key": "analytics",
+        "count": 197,
         "share": 14.1
       },
       {
-        "key": "metrics",
-        "count": 23,
-        "share": 13
+        "key": "SQL",
+        "count": 179,
+        "share": 12.8
       },
       {
-        "key": "Power BI",
-        "count": 20,
-        "share": 11.3
+        "key": "metrics",
+        "count": 169,
+        "share": 12.1
       },
       {
         "key": "Agile",
-        "count": 20,
-        "share": 11.3
-      },
-      {
-        "key": "R",
-        "count": 17,
+        "count": 134,
         "share": 9.6
       },
       {
-        "key": "AWS",
-        "count": 15,
-        "share": 8.5
-      },
-      {
-        "key": "Java",
-        "count": 12,
-        "share": 6.8
+        "key": "R",
+        "count": 132,
+        "share": 9.4
       },
       {
         "key": "Azure",
-        "count": 12,
+        "count": 99,
+        "share": 7.1
+      },
+      {
+        "key": "AWS",
+        "count": 96,
+        "share": 6.9
+      },
+      {
+        "key": "Power BI",
+        "count": 95,
         "share": 6.8
-      },
-      {
-        "key": "business requirements",
-        "count": 12,
-        "share": 6.8
-      },
-      {
-        "key": "Tableau",
-        "count": 10,
-        "share": 5.6
-      },
-      {
-        "key": "stakeholder management",
-        "count": 9,
-        "share": 5.1
       },
       {
         "key": "JavaScript",
-        "count": 9,
-        "share": 5.1
+        "count": 93,
+        "share": 6.6
       },
       {
-        "key": "machine learning",
-        "count": 8,
-        "share": 4.5
+        "key": "CI/CD",
+        "count": 91,
+        "share": 6.5
       },
       {
-        "key": "Jira",
-        "count": 7,
-        "share": 4
+        "key": "Java",
+        "count": 89,
+        "share": 6.4
       },
       {
-        "key": "segmentation",
-        "count": 6,
-        "share": 3.4
-      },
-      {
-        "key": "Linux",
-        "count": 6,
-        "share": 3.4
-      },
-      {
-        "key": "LLMs",
-        "count": 6,
-        "share": 3.4
+        "key": "stakeholder management",
+        "count": 79,
+        "share": 5.6
       },
       {
         "key": "React",
-        "count": 6,
-        "share": 3.4
+        "count": 70,
+        "share": 5
+      },
+      {
+        "key": "business requirements",
+        "count": 67,
+        "share": 4.8
+      },
+      {
+        "key": "Git",
+        "count": 67,
+        "share": 4.8
+      },
+      {
+        "key": "machine learning",
+        "count": 62,
+        "share": 4.4
+      },
+      {
+        "key": "forecasting",
+        "count": 58,
+        "share": 4.1
+      },
+      {
+        "key": "Jira",
+        "count": 57,
+        "share": 4.1
+      },
+      {
+        "key": "Tableau",
+        "count": 56,
+        "share": 4
       }
     ],
-    "hasPreferredSectionShare": 38.4,
-    "byRole": {},
+    "hasPreferredSectionShare": 35.5,
+    "byRole": {
+      "software-engineer": {
+        "sampleSize": 83,
+        "medianRequiredYears": 3,
+        "topTerms": [
+          {
+            "key": "Python",
+            "count": 44,
+            "share": 53
+          },
+          {
+            "key": "testing",
+            "count": 41,
+            "share": 49.4
+          },
+          {
+            "key": "Java",
+            "count": 31,
+            "share": 37.3
+          },
+          {
+            "key": "JavaScript",
+            "count": 29,
+            "share": 34.9
+          },
+          {
+            "key": "SQL",
+            "count": 23,
+            "share": 27.7
+          },
+          {
+            "key": "CI/CD",
+            "count": 23,
+            "share": 27.7
+          },
+          {
+            "key": "Agile",
+            "count": 22,
+            "share": 26.5
+          },
+          {
+            "key": "React",
+            "count": 17,
+            "share": 20.5
+          },
+          {
+            "key": "AWS",
+            "count": 16,
+            "share": 19.3
+          },
+          {
+            "key": "TypeScript",
+            "count": 15,
+            "share": 18.1
+          },
+          {
+            "key": "cross-functional",
+            "count": 15,
+            "share": 18.1
+          },
+          {
+            "key": "Git",
+            "count": 15,
+            "share": 18.1
+          }
+        ],
+        "remoteShare": 8.4,
+        "degreeRequiredShare": 3.6
+      },
+      "project-manager": {
+        "sampleSize": 42,
+        "medianRequiredYears": 7,
+        "topTerms": [
+          {
+            "key": "reporting",
+            "count": 22,
+            "share": 52.4
+          },
+          {
+            "key": "cross-functional",
+            "count": 21,
+            "share": 50
+          },
+          {
+            "key": "Agile",
+            "count": 16,
+            "share": 38.1
+          },
+          {
+            "key": "metrics",
+            "count": 13,
+            "share": 31
+          },
+          {
+            "key": "monitoring",
+            "count": 11,
+            "share": 26.2
+          },
+          {
+            "key": "stakeholder management",
+            "count": 10,
+            "share": 23.8
+          },
+          {
+            "key": "Scrum",
+            "count": 10,
+            "share": 23.8
+          },
+          {
+            "key": "testing",
+            "count": 9,
+            "share": 21.4
+          },
+          {
+            "key": "Jira",
+            "count": 9,
+            "share": 21.4
+          },
+          {
+            "key": "Confluence",
+            "count": 8,
+            "share": 19
+          },
+          {
+            "key": "prioritization",
+            "count": 7,
+            "share": 16.7
+          },
+          {
+            "key": "Azure",
+            "count": 7,
+            "share": 16.7
+          }
+        ],
+        "remoteShare": 4.8,
+        "degreeRequiredShare": 4.8
+      },
+      "data-analyst": {
+        "sampleSize": 37,
+        "medianRequiredYears": 0,
+        "topTerms": [
+          {
+            "key": "SQL",
+            "count": 25,
+            "share": 67.6
+          },
+          {
+            "key": "Python",
+            "count": 25,
+            "share": 67.6
+          },
+          {
+            "key": "analytics",
+            "count": 21,
+            "share": 56.8
+          },
+          {
+            "key": "Power BI",
+            "count": 18,
+            "share": 48.6
+          },
+          {
+            "key": "Excel",
+            "count": 18,
+            "share": 48.6
+          },
+          {
+            "key": "reporting",
+            "count": 18,
+            "share": 48.6
+          },
+          {
+            "key": "Tableau",
+            "count": 16,
+            "share": 43.2
+          },
+          {
+            "key": "cross-functional",
+            "count": 7,
+            "share": 18.9
+          },
+          {
+            "key": "R",
+            "count": 6,
+            "share": 16.2
+          },
+          {
+            "key": "data quality",
+            "count": 6,
+            "share": 16.2
+          },
+          {
+            "key": "data visualization",
+            "count": 6,
+            "share": 16.2
+          },
+          {
+            "key": "machine learning",
+            "count": 5,
+            "share": 13.5
+          }
+        ],
+        "remoteShare": 2.7,
+        "degreeRequiredShare": 5.4
+      }
+    },
     "byCountry": {
       "IN": {
-        "sampleSize": 97,
-        "share": 54.8,
-        "remoteShare": 7.2,
-        "medianRequiredYears": 3
+        "sampleSize": 575,
+        "share": 41,
+        "remoteShare": 7.5,
+        "medianRequiredYears": 2
+      },
+      "GB": {
+        "sampleSize": 30,
+        "share": 2.1,
+        "remoteShare": 3.3,
+        "medianRequiredYears": null
       },
       "US": {
-        "sampleSize": 33,
-        "share": 18.6,
-        "remoteShare": 9.1,
+        "sampleSize": 268,
+        "share": 19.1,
+        "remoteShare": 13.4,
         "medianRequiredYears": 3
+      },
+      "CA": {
+        "sampleSize": 37,
+        "share": 2.6,
+        "remoteShare": 8.1,
+        "medianRequiredYears": 5
       }
     }
   },
-  "jdCorpusSize": 177,
+  "jdCorpusSize": 1401,
   "sampleCaveat": "Aggregated from anonymous, content-free records of runs of the free ResumeAtlas tools (counts, scores and yes/no flags only — no resume text is stored). The sample is whoever used the tools in the window shown: self-selected, skewed toward software, data and engineering roles, and not a labour-market census. Treat every figure as a directional ResumeAtlas study."
 }

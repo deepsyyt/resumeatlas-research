@@ -1,53 +1,53 @@
 category,metric,value,unit,n,window,notes
-overview,Resumes tested,218,count,218,2026-06-23 to 2026-09-20,Distinct resumes run through the ResumeAtlas parsing analyzer. Not a test of any commercial ATS.
-overview,Submissions seen,322,count,218,2026-06-23 to 2026-09-20,
-overview,Scoring below 70,16.5,percent,218,2026-06-23 to 2026-09-20,Parse/format problems serious enough to risk losing content
-parse_check,Name - pass,92.2,percent,218,2026-06-23 to 2026-09-20,"Fails when: Name inside a header band, logo, or image"
-parse_check,Name - warn,0,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Name - fail,7.8,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Email - pass,95,percent,218,2026-06-23 to 2026-09-20,Fails when: Email shown only as an icon or in a graphic
-parse_check,Email - warn,0,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Email - fail,5,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Phone - pass,93.1,percent,218,2026-06-23 to 2026-09-20,Fails when: Number split across table cells or stylized
-parse_check,Phone - warn,6.9,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Phone - fail,0,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Section detection - pass,60.6,percent,218,2026-06-23 to 2026-09-20,Fails when: Creative headings like “My Journey” or “Toolbox”
-parse_check,Section detection - warn,23.4,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Section detection - fail,16.1,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Work experience - pass,74.3,percent,218,2026-06-23 to 2026-09-20,Fails when: Roles merged or missing title/date pairing
-parse_check,Work experience - warn,14.7,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Work experience - fail,11,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Dates - pass,90.8,percent,218,2026-06-23 to 2026-09-20,"Fails when: Mixed styles, “’21-’23”, or dates in graphics"
-parse_check,Dates - warn,2.3,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Dates - fail,6.9,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Skills - pass,72.9,percent,218,2026-06-23 to 2026-09-20,"Fails when: Skill grids, rating bars, or column layouts"
-parse_check,Skills - warn,4.1,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Skills - fail,22.9,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Education - pass,74.3,percent,218,2026-06-23 to 2026-09-20,Fails when: Degrees buried in prose or unlabeled sections
-parse_check,Education - warn,25.7,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Education - fail,0,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Tables & columns - pass,59.2,percent,218,2026-06-23 to 2026-09-20,Fails when: Two-column layouts and tables for core content
-parse_check,Tables & columns - warn,22,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Tables & columns - fail,18.8,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Icons & graphics - pass,71.6,percent,218,2026-06-23 to 2026-09-20,"Fails when: Contact icons, emoji, and decorative glyphs"
-parse_check,Icons & graphics - warn,9.2,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Icons & graphics - fail,19.3,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Bullet structure - pass,57.8,percent,218,2026-06-23 to 2026-09-20,CONFOUNDED by text extraction - excluded from interpretation. Fails when: Dense paragraphs with no bullet markers
-parse_check,Bullet structure - warn,3.2,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Bullet structure - fail,39,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Headers & footers - pass,92.2,percent,218,2026-06-23 to 2026-09-20,Fails when: Name/email/phone trapped in header or footer bands
-parse_check,Headers & footers - warn,7.8,percent,218,2026-06-23 to 2026-09-20,
-parse_check,Headers & footers - fail,0,percent,218,2026-06-23 to 2026-09-20,
-field_extraction,Name missing,7.8,percent,218,2026-06-23 to 2026-09-20,Absent from parsed output - cannot be distinguished from never present in the resume
-field_extraction,Email missing,5,percent,218,2026-06-23 to 2026-09-20,Absent from parsed output - cannot be distinguished from never present in the resume
-field_extraction,Phone missing,6.9,percent,218,2026-06-23 to 2026-09-20,Absent from parsed output - cannot be distinguished from never present in the resume
-field_extraction,LinkedIn missing,62.8,percent,218,2026-06-23 to 2026-09-20,Absent from parsed output - cannot be distinguished from never present in the resume
-field_extraction,Location missing,46.3,percent,218,2026-06-23 to 2026-09-20,Absent from parsed output - cannot be distinguished from never present in the resume
-sections_recognized,All three core sections,60.6,percent,218,2026-06-23 to 2026-09-20,
-sections_recognized,Two sections,23.4,percent,218,2026-06-23 to 2026-09-20,
-sections_recognized,One or none,16.1,percent,218,2026-06-23 to 2026-09-20,
-analyzer_score,Median,84,score 0-100,218,2026-06-23 to 2026-09-20,
-analyzer_score,Below 70,16.1,percent,218,2026-06-23 to 2026-09-20,
-analyzer_score,70-84,35.8,percent,218,2026-06-23 to 2026-09-20,
-analyzer_score,85 or higher,48.2,percent,218,2026-06-23 to 2026-09-20,
+overview,Resumes tested,462,count,462,2026-06-23 to 2026-11-10,Distinct resumes run through the ResumeAtlas parsing analyzer. Not a test of any commercial ATS.
+overview,Submissions seen,624,count,462,2026-06-23 to 2026-11-10,
+overview,Scoring below 70,4.5,percent,462,2026-06-23 to 2026-11-10,Parse/format problems serious enough to risk losing content
+parse_check,Name - pass,89.8,percent,462,2026-06-23 to 2026-11-10,"Fails when: Name inside a header band, logo, or image"
+parse_check,Name - warn,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Name - fail,10,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Email - pass,95.7,percent,462,2026-06-23 to 2026-11-10,Fails when: Email shown only as an icon or in a graphic
+parse_check,Email - warn,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Email - fail,4.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Phone - pass,93.5,percent,462,2026-06-23 to 2026-11-10,Fails when: Number split across table cells or stylized
+parse_check,Phone - warn,6.3,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Phone - fail,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Section detection - pass,83.1,percent,462,2026-06-23 to 2026-11-10,Fails when: Content left under no heading the parser recognizes
+parse_check,Section detection - warn,16.7,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Section detection - fail,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Work experience - pass,73.6,percent,462,2026-06-23 to 2026-11-10,Fails when: Roles merged or missing title/date pairing
+parse_check,Work experience - warn,9.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Work experience - fail,17.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Dates - pass,92.6,percent,462,2026-06-23 to 2026-11-10,"Fails when: Mixed styles, “’21-’23”, or dates in graphics"
+parse_check,Dates - warn,7.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Dates - fail,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Skills - pass,98.1,percent,462,2026-06-23 to 2026-11-10,"Fails when: A Skills heading whose items did not extract (grids, rating bars)"
+parse_check,Skills - warn,1.7,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Skills - fail,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Education - pass,98.7,percent,462,2026-06-23 to 2026-11-10,Fails when: An Education heading with nothing readable under it
+parse_check,Education - warn,1.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Education - fail,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Tables & columns - pass,74,percent,462,2026-06-23 to 2026-11-10,"Fails when: Text merged across columns or cells, or entries separated from their dates"
+parse_check,Tables & columns - warn,11.7,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Tables & columns - fail,14.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Icons & graphics - pass,89.6,percent,462,2026-06-23 to 2026-11-10,"Fails when: Contact icons, emoji, decorative glyphs, or text broken into fragments"
+parse_check,Icons & graphics - warn,6.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Icons & graphics - fail,4.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Bullet structure - pass,99.8,percent,462,2026-06-23 to 2026-11-10,CONFOUNDED by text extraction - excluded from interpretation. Fails when: Not scored: missing bullet symbols are not an extraction failure
+parse_check,Bullet structure - warn,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Bullet structure - fail,0,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Headers & footers - pass,90.7,percent,462,2026-06-23 to 2026-11-10,"Fails when: Name/email/phone, or a whole section, only in a header, footer or text box the extraction dropped"
+parse_check,Headers & footers - warn,9.1,percent,462,2026-06-23 to 2026-11-10,
+parse_check,Headers & footers - fail,0,percent,462,2026-06-23 to 2026-11-10,
+field_extraction,Name missing,10.2,percent,462,2026-06-23 to 2026-11-10,Absent from parsed output - cannot be distinguished from never present in the resume
+field_extraction,Email missing,4.3,percent,462,2026-06-23 to 2026-11-10,Absent from parsed output - cannot be distinguished from never present in the resume
+field_extraction,Phone missing,6.5,percent,462,2026-06-23 to 2026-11-10,Absent from parsed output - cannot be distinguished from never present in the resume
+field_extraction,LinkedIn missing,60.8,percent,462,2026-06-23 to 2026-11-10,Absent from parsed output - cannot be distinguished from never present in the resume
+field_extraction,Location missing,54.8,percent,462,2026-06-23 to 2026-11-10,Absent from parsed output - cannot be distinguished from never present in the resume
+sections_recognized,All three core sections,71.9,percent,462,2026-06-23 to 2026-11-10,
+sections_recognized,Two sections,16.7,percent,462,2026-06-23 to 2026-11-10,
+sections_recognized,One or none,11.5,percent,462,2026-06-23 to 2026-11-10,
+analyzer_score,Median,95,score 0-100,462,2026-06-23 to 2026-11-10,
+analyzer_score,Below 70,32.9,percent,462,2026-06-23 to 2026-11-10,
+analyzer_score,70-84,10.6,percent,462,2026-06-23 to 2026-11-10,
+analyzer_score,85 or higher,56.5,percent,462,2026-06-23 to 2026-11-10,
 blended_model_score,Median,80,score 0-100,1085,2026-03-26 to 2026-06-19,Different corpus and window from the parse checks above - do not pool

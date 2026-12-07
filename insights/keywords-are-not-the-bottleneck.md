@@ -12,12 +12,12 @@ Three measurements from the same corpus, each pointing the same direction:
 
 | Measure | Median | Sample |
 | --- | --- | --- |
-| Keyword coverage against the target posting | **80%** | 3,218 |
-| Required skills missing | **4** | 3,218 |
-| Skills named but not evidenced in any bullet | **3** | 2,085 |
-| Bullets containing a measurable result | **4.7%** | 2,075 |
+| Keyword coverage against the target posting | **80%** | 3,522 |
+| Required skills missing | **4** | 3,522 |
+| Skills named but not evidenced in any bullet | **3** | 2,389 |
+| Bullets containing a measurable result | **4.6%** | 2,362 |
 
-*Snapshot 2026-11-11. Sample sizes differ by signal; windows are not pooled.*
+*Snapshot 2026-11-25. Sample sizes differ by signal; windows are not pooled.*
 
 <!-- /GENERATED -->
 

@@ -1,507 +1,613 @@
 {
-  "generatedAt": "2026-09-20",
-  "sampleSize": 218,
-  "submissionCount": 322,
+  "generatedAt": "2026-11-11",
+  "sampleSize": 462,
+  "submissionCount": 624,
   "windowStart": "2026-06-23",
-  "windowEnd": "2026-09-20",
-  "notParsedShare": 16.5,
+  "windowEnd": "2026-11-10",
+  "notParsedShare": 4.5,
   "analyzerScoreDistribution": {
-    "sampleSize": 218,
-    "median": 84,
-    "below70Share": 16.1,
-    "mid70to84Share": 35.8,
-    "atLeast85Share": 48.2
+    "sampleSize": 462,
+    "median": 95,
+    "below70Share": 32.9,
+    "mid70to84Share": 10.6,
+    "atLeast85Share": 56.5
   },
   "sectionsRecognized": {
-    "sampleSize": 218,
-    "allThreeShare": 60.6,
-    "twoShare": 23.4,
-    "oneOrNoneShare": 16.1
+    "sampleSize": 462,
+    "allThreeShare": 71.9,
+    "twoShare": 16.7,
+    "oneOrNoneShare": 11.5
   },
   "sectionHeadings": {
-    "sampleSize": 218,
+    "sampleSize": 462,
     "recognizedShare": {
-      "Summary": 76.1,
-      "Experience": 79.8,
-      "Education": 79.8,
-      "Skills": 77.1,
-      "Certifications": 57.3,
-      "Projects": 33.9
+      "Summary": 78.1,
+      "Experience": 84.8,
+      "Education": 86.1,
+      "Skills": 82.9,
+      "Certifications": 55.4,
+      "Projects": 33.3
     },
-    "medianSectionsRecognized": 4,
+    "medianSectionsRecognized": 5,
     "wording": {
       "Summary": [
         {
           "heading": "professional summary",
-          "count": 73,
-          "share": 44
+          "count": 169,
+          "share": 46.8
         },
         {
           "heading": "summary",
-          "count": 64,
-          "share": 38.6
+          "count": 102,
+          "share": 28.3
         },
         {
           "heading": "profile",
-          "count": 8,
-          "share": 4.8
+          "count": 26,
+          "share": 7.2
+        },
+        {
+          "heading": "other",
+          "count": 21,
+          "share": 5.8
         },
         {
           "heading": "objective",
-          "count": 7,
-          "share": 4.2
-        },
-        {
-          "heading": "professional profile",
-          "count": 5,
-          "share": 3
-        },
-        {
-          "heading": "career summary",
-          "count": 4,
-          "share": 2.4
+          "count": 12,
+          "share": 3.3
         },
         {
           "heading": "career objective",
-          "count": 3,
-          "share": 1.8
+          "count": 11,
+          "share": 3
+        },
+        {
+          "heading": "professional profile",
+          "count": 10,
+          "share": 2.8
+        },
+        {
+          "heading": "career summary",
+          "count": 5,
+          "share": 1.4
         },
         {
           "heading": "about me",
-          "count": 2,
-          "share": 1.2
+          "count": 4,
+          "share": 1.1
+        },
+        {
+          "heading": "executive summary",
+          "count": 1,
+          "share": 0.3
         }
       ],
       "Experience": [
         {
-          "heading": "experience",
-          "count": 71,
-          "share": 40.8
+          "heading": "professional experience",
+          "count": 132,
+          "share": 33.7
         },
         {
-          "heading": "professional experience",
-          "count": 53,
-          "share": 30.5
+          "heading": "experience",
+          "count": 129,
+          "share": 32.9
         },
         {
           "heading": "work experience",
-          "count": 35,
-          "share": 20.1
+          "count": 70,
+          "share": 17.9
+        },
+        {
+          "heading": "other",
+          "count": 29,
+          "share": 7.4
         },
         {
           "heading": "work history",
-          "count": 4,
-          "share": 2.3
-        },
-        {
-          "heading": "internships",
-          "count": 3,
-          "share": 1.7
+          "count": 11,
+          "share": 2.8
         },
         {
           "heading": "internship experience",
-          "count": 2,
-          "share": 1.1
+          "count": 7,
+          "share": 1.8
+        },
+        {
+          "heading": "internships",
+          "count": 4,
+          "share": 1
         },
         {
           "heading": "internship",
-          "count": 2,
-          "share": 1.1
+          "count": 4,
+          "share": 1
+        },
+        {
+          "heading": "employment history",
+          "count": 3,
+          "share": 0.8
         },
         {
           "heading": "career history",
           "count": 2,
-          "share": 1.1
-        },
-        {
-          "heading": "employment history",
-          "count": 1,
-          "share": 0.6
+          "share": 0.5
         },
         {
           "heading": "relevant experience",
           "count": 1,
-          "share": 0.6
+          "share": 0.3
         }
       ],
       "Education": [
         {
           "heading": "education",
-          "count": 174,
-          "share": 100
+          "count": 347,
+          "share": 87.2
+        },
+        {
+          "heading": "other",
+          "count": 49,
+          "share": 12.3
+        },
+        {
+          "heading": "education & training",
+          "count": 1,
+          "share": 0.3
+        },
+        {
+          "heading": "academics",
+          "count": 1,
+          "share": 0.3
         }
       ],
       "Skills": [
         {
           "heading": "skills",
-          "count": 92,
-          "share": 54.8
+          "count": 163,
+          "share": 42.6
         },
         {
           "heading": "technical skills",
-          "count": 28,
-          "share": 16.7
+          "count": 69,
+          "share": 18
+        },
+        {
+          "heading": "other",
+          "count": 58,
+          "share": 15.1
         },
         {
           "heading": "core competencies",
-          "count": 17,
-          "share": 10.1
+          "count": 37,
+          "share": 9.7
         },
         {
           "heading": "core skills",
-          "count": 14,
-          "share": 8.3
+          "count": 31,
+          "share": 8.1
         },
         {
           "heading": "key skills",
-          "count": 9,
-          "share": 5.4
+          "count": 14,
+          "share": 3.7
         },
         {
           "heading": "technical expertise",
-          "count": 3,
-          "share": 1.8
+          "count": 4,
+          "share": 1
         },
         {
-          "heading": "skills & tools",
+          "heading": "professional skills",
+          "count": 2,
+          "share": 0.5
+        },
+        {
+          "heading": "areas of expertise",
           "count": 1,
-          "share": 0.6
+          "share": 0.3
         },
         {
           "heading": "tools",
           "count": 1,
-          "share": 0.6
-        },
-        {
-          "heading": "professional skills",
-          "count": 1,
-          "share": 0.6
+          "share": 0.3
         },
         {
           "heading": "competencies",
           "count": 1,
-          "share": 0.6
+          "share": 0.3
         },
         {
           "heading": "technical proficiencies",
           "count": 1,
-          "share": 0.6
+          "share": 0.3
+        },
+        {
+          "heading": "skills & tools",
+          "count": 1,
+          "share": 0.3
         }
       ],
       "Certifications": [
         {
           "heading": "certifications",
-          "count": 72,
-          "share": 57.6
+          "count": 140,
+          "share": 54.7
         },
         {
           "heading": "other",
-          "count": 47,
-          "share": 37.6
+          "count": 106,
+          "share": 41.4
         },
         {
           "heading": "certificates",
-          "count": 5,
-          "share": 4
+          "count": 9,
+          "share": 3.5
         },
         {
           "heading": "licenses & certifications",
           "count": 1,
-          "share": 0.8
+          "share": 0.4
         }
       ],
       "Projects": [
         {
           "heading": "projects",
-          "count": 51,
-          "share": 68.9
+          "count": 100,
+          "share": 64.9
         },
         {
           "heading": "other",
-          "count": 19,
-          "share": 25.7
+          "count": 46,
+          "share": 29.9
         },
         {
           "heading": "key projects",
-          "count": 2,
-          "share": 2.7
+          "count": 4,
+          "share": 2.6
         },
         {
           "heading": "academic projects",
-          "count": 1,
-          "share": 1.4
+          "count": 3,
+          "share": 1.9
         },
         {
           "heading": "personal projects",
           "count": 1,
-          "share": 1.4
+          "share": 0.6
         }
       ]
     },
     "order": {
-      "sampleSize": 200,
+      "sampleSize": 424,
       "firstSection": [
         {
           "section": "Summary",
-          "count": 159,
-          "share": 79.5
-        },
-        {
-          "section": "Experience",
-          "count": 18,
-          "share": 9
+          "count": 345,
+          "share": 81.4
         },
         {
           "section": "Skills",
-          "count": 15,
+          "count": 32,
           "share": 7.5
         },
         {
+          "section": "Experience",
+          "count": 30,
+          "share": 7.1
+        },
+        {
           "section": "Education",
-          "count": 4,
-          "share": 2
+          "count": 12,
+          "share": 2.8
+        },
+        {
+          "section": "Certifications",
+          "count": 3,
+          "share": 0.7
         },
         {
           "section": "Projects",
           "count": 2,
-          "share": 1
-        },
-        {
-          "section": "Certifications",
-          "count": 2,
-          "share": 1
+          "share": 0.5
         }
       ],
       "summaryBeforeExperience": {
-        "sampleSize": 147,
-        "share": 98.6
+        "sampleSize": 334,
+        "share": 98.8
       },
       "skillsBeforeExperience": {
-        "sampleSize": 149,
-        "share": 65.8
+        "sampleSize": 347,
+        "share": 69.2
       },
       "educationBeforeExperience": {
-        "sampleSize": 150,
-        "share": 15.3
+        "sampleSize": 367,
+        "share": 21.8
       }
     },
     "unrecognized": [
       {
-        "heading": "contact",
-        "count": 12,
-        "share": 5.5,
-        "readsAs": null
-      },
-      {
-        "heading": "additional information",
-        "count": 10,
-        "share": 4.6,
-        "readsAs": null
-      },
-      {
         "heading": "declaration",
-        "count": 10,
-        "share": 4.6,
-        "readsAs": null
-      },
-      {
-        "heading": "key achievements",
-        "count": 7,
-        "share": 3.2,
+        "count": 23,
+        "share": 5,
         "readsAs": null
       },
       {
         "heading": "personal details",
-        "count": 6,
-        "share": 2.8,
+        "count": 23,
+        "share": 5,
+        "readsAs": null
+      },
+      {
+        "heading": "additional information",
+        "count": 20,
+        "share": 4.3,
+        "readsAs": null
+      },
+      {
+        "heading": "contact",
+        "count": 19,
+        "share": 4.1,
+        "readsAs": null
+      },
+      {
+        "heading": "key achievements",
+        "count": 9,
+        "share": 1.9,
+        "readsAs": null
+      },
+      {
+        "heading": "personal information",
+        "count": 7,
+        "share": 1.5,
         "readsAs": null
       },
       {
         "heading": "language",
-        "count": 5,
-        "share": 2.3,
+        "count": 7,
+        "share": 1.5,
+        "readsAs": null
+      },
+      {
+        "heading": "leadership",
+        "count": 6,
+        "share": 1.3,
         "readsAs": null
       },
       {
         "heading": "accomplishments",
-        "count": 3,
-        "share": 1.4,
-        "readsAs": null
-      },
-      {
-        "heading": "strengths",
-        "count": 3,
-        "share": 1.4,
-        "readsAs": "Skills"
-      },
-      {
-        "heading": "achievement",
-        "count": 3,
-        "share": 1.4,
-        "readsAs": null
-      },
-      {
-        "heading": "extracurricular activities",
-        "count": 3,
-        "share": 1.4,
-        "readsAs": null
-      },
-      {
-        "heading": "additional",
-        "count": 3,
-        "share": 1.4,
+        "count": 6,
+        "share": 1.3,
         "readsAs": null
       },
       {
         "heading": "accomplishment",
+        "count": 4,
+        "share": 0.9,
+        "readsAs": null
+      },
+      {
+        "heading": "technology",
+        "count": 4,
+        "share": 0.9,
+        "readsAs": "Skills"
+      },
+      {
+        "heading": "extracurricular activities",
+        "count": 4,
+        "share": 0.9,
+        "readsAs": null
+      },
+      {
+        "heading": "additional",
+        "count": 4,
+        "share": 0.9,
+        "readsAs": null
+      },
+      {
+        "heading": "achievement",
+        "count": 4,
+        "share": 0.9,
+        "readsAs": null
+      },
+      {
+        "heading": "professional development",
         "count": 3,
-        "share": 1.4,
+        "share": 0.6,
+        "readsAs": null
+      },
+      {
+        "heading": "work experiences",
+        "count": 3,
+        "share": 0.6,
+        "readsAs": "Experience"
+      },
+      {
+        "heading": "details",
+        "count": 3,
+        "share": 0.6,
+        "readsAs": null
+      },
+      {
+        "heading": "skills & interests",
+        "count": 3,
+        "share": 0.6,
+        "readsAs": "Skills"
+      },
+      {
+        "heading": "training",
+        "count": 3,
+        "share": 0.6,
+        "readsAs": "Education"
+      },
+      {
+        "heading": "development",
+        "count": 3,
+        "share": 0.6,
+        "readsAs": null
+      },
+      {
+        "heading": "courses",
+        "count": 3,
+        "share": 0.6,
+        "readsAs": "Education"
+      },
+      {
+        "heading": "contact details",
+        "count": 3,
+        "share": 0.6,
+        "readsAs": null
+      },
+      {
+        "heading": "volunteer",
+        "count": 3,
+        "share": 0.6,
         "readsAs": null
       }
     ],
     "minHeadingResumes": 3,
-    "resumesWithUnrecognizedCoreShare": 14.2
+    "resumesWithUnrecognizedCoreShare": 5.6
   },
   "summarySection": {
-    "sampleSize": 218,
-    "hasSummaryShare": 76.1,
-    "lengthSampleSize": 155,
+    "sampleSize": 462,
+    "hasSummaryShare": 78.1,
+    "lengthSampleSize": 338,
     "excluded": 3,
-    "medianWords": 79,
-    "p25Words": 58,
-    "p75Words": 122,
-    "shareUnder30Words": 4.5,
-    "share30to60Words": 23.9,
-    "shareOver60Words": 71.6,
-    "shareOver100Words": 36.8
+    "medianWords": 78,
+    "p25Words": 55,
+    "p75Words": 108,
+    "shareUnder30Words": 7.4,
+    "share30to60Words": 23.7,
+    "shareOver60Words": 68.9,
+    "shareOver100Words": 29
   },
   "fieldExtraction": {
-    "sampleSize": 218,
-    "nameMissingShare": 7.8,
-    "emailMissingShare": 5,
-    "phoneMissingShare": 6.9,
-    "linkedinMissingShare": 62.8,
-    "locationMissingShare": 46.3
+    "sampleSize": 462,
+    "nameMissingShare": 10.2,
+    "emailMissingShare": 4.3,
+    "phoneMissingShare": 6.5,
+    "linkedinMissingShare": 60.8,
+    "locationMissingShare": 54.8
   },
   "parseChecks": [
     {
       "id": "name",
       "label": "Name",
       "failsWhen": "Name inside a header band, logo, or image",
-      "passRate": 92.2,
+      "passRate": 89.8,
       "warnRate": 0,
-      "failRate": 7.8,
-      "flaggedRate": 7.8,
+      "failRate": 10,
+      "flaggedRate": 10,
       "confounded": false
     },
     {
       "id": "email",
       "label": "Email",
       "failsWhen": "Email shown only as an icon or in a graphic",
-      "passRate": 95,
+      "passRate": 95.7,
       "warnRate": 0,
-      "failRate": 5,
-      "flaggedRate": 5,
+      "failRate": 4.1,
+      "flaggedRate": 4.1,
       "confounded": false
     },
     {
       "id": "phone",
       "label": "Phone",
       "failsWhen": "Number split across table cells or stylized",
-      "passRate": 93.1,
-      "warnRate": 6.9,
+      "passRate": 93.5,
+      "warnRate": 6.3,
       "failRate": 0,
-      "flaggedRate": 6.9,
+      "flaggedRate": 6.3,
       "confounded": false
     },
     {
       "id": "sections",
       "label": "Section detection",
-      "failsWhen": "Creative headings like “My Journey” or “Toolbox”",
-      "passRate": 60.6,
-      "warnRate": 23.4,
-      "failRate": 16.1,
-      "flaggedRate": 39.4,
+      "failsWhen": "Content left under no heading the parser recognizes",
+      "passRate": 83.1,
+      "warnRate": 16.7,
+      "failRate": 0,
+      "flaggedRate": 16.7,
       "confounded": false
     },
     {
       "id": "experience",
       "label": "Work experience",
       "failsWhen": "Roles merged or missing title/date pairing",
-      "passRate": 74.3,
-      "warnRate": 14.7,
-      "failRate": 11,
-      "flaggedRate": 25.7,
+      "passRate": 73.6,
+      "warnRate": 9.1,
+      "failRate": 17.1,
+      "flaggedRate": 26.2,
       "confounded": false
     },
     {
       "id": "dates",
       "label": "Dates",
       "failsWhen": "Mixed styles, “’21-’23”, or dates in graphics",
-      "passRate": 90.8,
-      "warnRate": 2.3,
-      "failRate": 6.9,
-      "flaggedRate": 9.2,
+      "passRate": 92.6,
+      "warnRate": 7.1,
+      "failRate": 0,
+      "flaggedRate": 7.1,
       "confounded": false
     },
     {
       "id": "skills",
       "label": "Skills",
-      "failsWhen": "Skill grids, rating bars, or column layouts",
-      "passRate": 72.9,
-      "warnRate": 4.1,
-      "failRate": 22.9,
-      "flaggedRate": 27.1,
+      "failsWhen": "A Skills heading whose items did not extract (grids, rating bars)",
+      "passRate": 98.1,
+      "warnRate": 1.7,
+      "failRate": 0,
+      "flaggedRate": 1.7,
       "confounded": false
     },
     {
       "id": "education",
       "label": "Education",
-      "failsWhen": "Degrees buried in prose or unlabeled sections",
-      "passRate": 74.3,
-      "warnRate": 25.7,
+      "failsWhen": "An Education heading with nothing readable under it",
+      "passRate": 98.7,
+      "warnRate": 1.1,
       "failRate": 0,
-      "flaggedRate": 25.7,
+      "flaggedRate": 1.1,
       "confounded": false
     },
     {
       "id": "tables",
       "label": "Tables & columns",
-      "failsWhen": "Two-column layouts and tables for core content",
-      "passRate": 59.2,
-      "warnRate": 22,
-      "failRate": 18.8,
-      "flaggedRate": 40.8,
+      "failsWhen": "Text merged across columns or cells, or entries separated from their dates",
+      "passRate": 74,
+      "warnRate": 11.7,
+      "failRate": 14.1,
+      "flaggedRate": 25.8,
       "confounded": false
     },
     {
       "id": "icons",
       "label": "Icons & graphics",
-      "failsWhen": "Contact icons, emoji, and decorative glyphs",
-      "passRate": 71.6,
-      "warnRate": 9.2,
-      "failRate": 19.3,
-      "flaggedRate": 28.4,
+      "failsWhen": "Contact icons, emoji, decorative glyphs, or text broken into fragments",
+      "passRate": 89.6,
+      "warnRate": 6.1,
+      "failRate": 4.1,
+      "flaggedRate": 10.2,
       "confounded": false
     },
     {
       "id": "bullets",
       "label": "Bullet structure",
-      "failsWhen": "Dense paragraphs with no bullet markers",
-      "passRate": 57.8,
-      "warnRate": 3.2,
-      "failRate": 39,
-      "flaggedRate": 42.2,
+      "failsWhen": "Not scored: missing bullet symbols are not an extraction failure",
+      "passRate": 99.8,
+      "warnRate": 0,
+      "failRate": 0,
+      "flaggedRate": 0,
       "confounded": true
     },
     {
       "id": "headers",
       "label": "Headers & footers",
-      "failsWhen": "Name/email/phone trapped in header or footer bands",
-      "passRate": 92.2,
-      "warnRate": 7.8,
+      "failsWhen": "Name/email/phone, or a whole section, only in a header, footer or text box the extraction dropped",
+      "passRate": 90.7,
+      "warnRate": 9.1,
       "failRate": 0,
-      "flaggedRate": 7.8,
+      "flaggedRate": 9.1,
       "confounded": false
     }
   ],

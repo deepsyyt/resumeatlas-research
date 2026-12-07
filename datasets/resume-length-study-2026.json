@@ -1,0 +1,876 @@
+{
+  "schema": 1,
+  "title": "Resume Length by Country and Career Stage: Findings from 1,294 Real Resumes",
+  "extractedAt": "2026-12-07T07:50:55.813Z",
+  "windowStart": "2026-09-21",
+  "windowEnd": "2026-12-07",
+  "eligibility": "ats_check events from the in-browser ATS checker where the uploaded file was a PDF with a readable page count, re-validated with the capture-layer allowlist and deduplicated by content hash (one row per distinct resume).",
+  "totals": {
+    "eventsRead": 4388,
+    "rejectedByAllowlist": 0,
+    "atsCheckEvents": 1621,
+    "excluded": {
+      "notPdf": 327,
+      "pdfWithoutPageCount": 0,
+      "duplicateContentHash": 0
+    },
+    "eligiblePdf": 1294,
+    "missingCountry": 19,
+    "missingExperienceSpan": 22
+  },
+  "reportingGate": 30,
+  "overall": {
+    "n": 1294,
+    "onePage": {
+      "count": 623,
+      "share": 48.1,
+      "lo": 45.4,
+      "hi": 50.9
+    },
+    "twoPage": {
+      "count": 534,
+      "share": 41.3
+    },
+    "threePlus": {
+      "count": 137,
+      "share": 10.6
+    }
+  },
+  "byBand": [
+    {
+      "key": "0-2",
+      "label": "0-2 years",
+      "n": 90,
+      "onePage": {
+        "count": 63,
+        "share": 70,
+        "lo": 59.9,
+        "hi": 78.5
+      },
+      "twoPage": {
+        "count": 25,
+        "share": 27.8
+      },
+      "threePlus": {
+        "count": 2,
+        "share": 2.2
+      }
+    },
+    {
+      "key": "3-7",
+      "label": "3-7 years",
+      "n": 509,
+      "onePage": {
+        "count": 329,
+        "share": 64.6,
+        "lo": 60.4,
+        "hi": 68.7
+      },
+      "twoPage": {
+        "count": 162,
+        "share": 31.8
+      },
+      "threePlus": {
+        "count": 18,
+        "share": 3.5
+      }
+    },
+    {
+      "key": "8-15",
+      "label": "8-15 years",
+      "n": 364,
+      "onePage": {
+        "count": 156,
+        "share": 42.9,
+        "lo": 37.9,
+        "hi": 48
+      },
+      "twoPage": {
+        "count": 169,
+        "share": 46.4
+      },
+      "threePlus": {
+        "count": 39,
+        "share": 10.7
+      }
+    },
+    {
+      "key": "16+",
+      "label": "16+ years",
+      "n": 309,
+      "onePage": {
+        "count": 58,
+        "share": 18.8,
+        "lo": 14.8,
+        "hi": 23.5
+      },
+      "twoPage": {
+        "count": 176,
+        "share": 57
+      },
+      "threePlus": {
+        "count": 75,
+        "share": 24.3
+      }
+    }
+  ],
+  "headline": [
+    {
+      "key": "0-7",
+      "label": "0-7 years",
+      "n": 599,
+      "onePage": {
+        "count": 392,
+        "share": 65.4,
+        "lo": 61.5,
+        "hi": 69.1
+      },
+      "twoPage": {
+        "count": 187,
+        "share": 31.2
+      },
+      "threePlus": {
+        "count": 20,
+        "share": 3.3
+      }
+    },
+    {
+      "key": "8+",
+      "label": "8+ years",
+      "n": 673,
+      "onePage": {
+        "count": 214,
+        "share": 31.8,
+        "lo": 28.4,
+        "hi": 35.4
+      },
+      "twoPage": {
+        "count": 345,
+        "share": 51.3
+      },
+      "threePlus": {
+        "count": 114,
+        "share": 16.9
+      }
+    }
+  ],
+  "byGroup": [
+    {
+      "key": "us-in",
+      "label": "US + India",
+      "n": 487,
+      "onePage": {
+        "count": 331,
+        "share": 68,
+        "lo": 63.7,
+        "hi": 72
+      },
+      "twoPage": {
+        "count": 131,
+        "share": 26.9
+      },
+      "threePlus": {
+        "count": 25,
+        "share": 5.1
+      },
+      "composition": {
+        "countryCount": 2,
+        "countries": [
+          {
+            "country": "IN",
+            "n": 291
+          },
+          {
+            "country": "US",
+            "n": 196
+          }
+        ]
+      },
+      "byHeadlineCut": [
+        {
+          "key": "0-7",
+          "label": "0-7 years",
+          "n": 238,
+          "onePage": {
+            "count": 193,
+            "share": 81.1,
+            "lo": 75.6,
+            "hi": 85.6
+          },
+          "twoPage": {
+            "count": 42,
+            "share": 17.6
+          },
+          "threePlus": {
+            "count": 3,
+            "share": 1.3
+          }
+        },
+        {
+          "key": "8+",
+          "label": "8+ years",
+          "n": 237,
+          "onePage": {
+            "count": 128,
+            "share": 54,
+            "lo": 47.6,
+            "hi": 60.2
+          },
+          "twoPage": {
+            "count": 89,
+            "share": 37.6
+          },
+          "threePlus": {
+            "count": 20,
+            "share": 8.4
+          }
+        }
+      ],
+      "byBand": [
+        {
+          "key": "0-2",
+          "label": "0-2 years",
+          "n": 44,
+          "onePage": {
+            "count": 31,
+            "share": 70.5,
+            "lo": 55.8,
+            "hi": 81.8
+          },
+          "twoPage": {
+            "count": 11,
+            "share": 25
+          },
+          "threePlus": {
+            "count": 2,
+            "share": 4.5
+          }
+        },
+        {
+          "key": "3-7",
+          "label": "3-7 years",
+          "n": 194,
+          "onePage": {
+            "count": 162,
+            "share": 83.5,
+            "lo": 77.6,
+            "hi": 88.1
+          },
+          "twoPage": {
+            "count": 31,
+            "share": 16
+          },
+          "threePlus": {
+            "count": 1,
+            "share": 0.5
+          }
+        },
+        {
+          "key": "8-15",
+          "label": "8-15 years",
+          "n": 173,
+          "onePage": {
+            "count": 99,
+            "share": 57.2,
+            "lo": 49.8,
+            "hi": 64.4
+          },
+          "twoPage": {
+            "count": 65,
+            "share": 37.6
+          },
+          "threePlus": {
+            "count": 9,
+            "share": 5.2
+          }
+        },
+        {
+          "key": "16+",
+          "label": "16+ years",
+          "n": 64,
+          "onePage": {
+            "count": 29,
+            "share": 45.3,
+            "lo": 33.7,
+            "hi": 57.4
+          },
+          "twoPage": {
+            "count": 24,
+            "share": 37.5
+          },
+          "threePlus": {
+            "count": 11,
+            "share": 17.2
+          }
+        }
+      ]
+    },
+    {
+      "key": "fr",
+      "label": "France",
+      "n": 140,
+      "onePage": {
+        "count": 41,
+        "share": 29.3,
+        "lo": 22.4,
+        "hi": 37.3
+      },
+      "twoPage": {
+        "count": 98,
+        "share": 70
+      },
+      "threePlus": {
+        "count": 1,
+        "share": 0.7
+      },
+      "composition": {
+        "countryCount": 1,
+        "countries": [
+          {
+            "country": "FR",
+            "n": 140
+          }
+        ]
+      },
+      "byHeadlineCut": [
+        {
+          "key": "0-7",
+          "label": "0-7 years",
+          "n": 94,
+          "onePage": {
+            "count": 29,
+            "share": 30.9,
+            "lo": 22.4,
+            "hi": 40.8
+          },
+          "twoPage": {
+            "count": 65,
+            "share": 69.1
+          },
+          "threePlus": {
+            "count": 0,
+            "share": 0
+          }
+        },
+        {
+          "key": "8+",
+          "label": "8+ years",
+          "n": 45,
+          "onePage": {
+            "count": 11,
+            "share": 24.4,
+            "lo": 14.2,
+            "hi": 38.7
+          },
+          "twoPage": {
+            "count": 33,
+            "share": 73.3
+          },
+          "threePlus": {
+            "count": 1,
+            "share": 2.2
+          }
+        }
+      ],
+      "byBand": [
+        {
+          "key": "0-2",
+          "label": "0-2 years",
+          "n": 2,
+          "published": false,
+          "reason": "not published (n < 30)"
+        },
+        {
+          "key": "3-7",
+          "label": "3-7 years",
+          "n": 92,
+          "onePage": {
+            "count": 29,
+            "share": 31.5,
+            "lo": 22.9,
+            "hi": 41.6
+          },
+          "twoPage": {
+            "count": 63,
+            "share": 68.5
+          },
+          "threePlus": {
+            "count": 0,
+            "share": 0
+          }
+        },
+        {
+          "key": "8-15",
+          "label": "8-15 years",
+          "n": 6,
+          "published": false,
+          "reason": "not published (n < 30)"
+        },
+        {
+          "key": "16+",
+          "label": "16+ years",
+          "n": 39,
+          "onePage": {
+            "count": 7,
+            "share": 17.9,
+            "lo": 9,
+            "hi": 32.7
+          },
+          "twoPage": {
+            "count": 31,
+            "share": 79.5
+          },
+          "threePlus": {
+            "count": 1,
+            "share": 2.6
+          }
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "label": "All other countries (pooled)",
+      "n": 648,
+      "onePage": {
+        "count": 246,
+        "share": 38,
+        "lo": 34.3,
+        "hi": 41.8
+      },
+      "twoPage": {
+        "count": 299,
+        "share": 46.1
+      },
+      "threePlus": {
+        "count": 103,
+        "share": 15.9
+      },
+      "composition": {
+        "countryCount": 72,
+        "countries": [
+          {
+            "country": "EG",
+            "n": 41
+          },
+          {
+            "country": "CA",
+            "n": 37
+          },
+          {
+            "country": "DE",
+            "n": 37
+          },
+          {
+            "country": "AE",
+            "n": 32
+          },
+          {
+            "country": "AU",
+            "n": 32
+          },
+          {
+            "country": "SA",
+            "n": 32
+          },
+          {
+            "country": "TH",
+            "n": 32
+          },
+          {
+            "country": "PK",
+            "n": 26
+          },
+          {
+            "country": "GB",
+            "n": 24
+          },
+          {
+            "country": "TR",
+            "n": 24
+          },
+          {
+            "country": "MY",
+            "n": 20
+          },
+          {
+            "country": "GE",
+            "n": 18
+          },
+          {
+            "country": "PH",
+            "n": 15
+          },
+          {
+            "country": "PL",
+            "n": 15
+          },
+          {
+            "country": "ID",
+            "n": 14
+          },
+          {
+            "country": "IT",
+            "n": 13
+          },
+          {
+            "country": "MA",
+            "n": 11
+          },
+          {
+            "country": "SE",
+            "n": 11
+          },
+          {
+            "country": "BY",
+            "n": 10
+          },
+          {
+            "country": "CR",
+            "n": 10
+          },
+          {
+            "country": "NL",
+            "n": 10
+          },
+          {
+            "country": "PT",
+            "n": 10
+          },
+          {
+            "country": "TN",
+            "n": 10
+          },
+          {
+            "country": "ZA",
+            "n": 10
+          },
+          {
+            "country": "BD",
+            "n": 9
+          },
+          {
+            "country": "ES",
+            "n": 9
+          },
+          {
+            "country": "GR",
+            "n": 9
+          },
+          {
+            "country": "JO",
+            "n": 9
+          },
+          {
+            "country": "CO",
+            "n": 7
+          },
+          {
+            "country": "SG",
+            "n": 7
+          },
+          {
+            "country": "CH",
+            "n": 6
+          },
+          {
+            "country": "AT",
+            "n": 5
+          },
+          {
+            "country": "BE",
+            "n": 5
+          },
+          {
+            "country": "IE",
+            "n": 5
+          },
+          {
+            "country": "NP",
+            "n": 5
+          },
+          {
+            "country": "RS",
+            "n": 5
+          },
+          {
+            "country": "AR",
+            "n": 4
+          },
+          {
+            "country": "BR",
+            "n": 4
+          },
+          {
+            "country": "HU",
+            "n": 4
+          },
+          {
+            "country": "KZ",
+            "n": 4
+          },
+          {
+            "country": "LK",
+            "n": 4
+          },
+          {
+            "country": "CZ",
+            "n": 3
+          },
+          {
+            "country": "DK",
+            "n": 3
+          },
+          {
+            "country": "MX",
+            "n": 3
+          },
+          {
+            "country": "QA",
+            "n": 3
+          },
+          {
+            "country": "CM",
+            "n": 2
+          },
+          {
+            "country": "EE",
+            "n": 2
+          },
+          {
+            "country": "ET",
+            "n": 2
+          },
+          {
+            "country": "FI",
+            "n": 2
+          },
+          {
+            "country": "IL",
+            "n": 2
+          },
+          {
+            "country": "LB",
+            "n": 2
+          },
+          {
+            "country": "MZ",
+            "n": 2
+          },
+          {
+            "country": "NG",
+            "n": 2
+          },
+          {
+            "country": "RU",
+            "n": 2
+          },
+          {
+            "country": "SD",
+            "n": 2
+          },
+          {
+            "country": "SK",
+            "n": 2
+          },
+          {
+            "country": "UY",
+            "n": 2
+          },
+          {
+            "country": "VN",
+            "n": 2
+          },
+          {
+            "country": "ZW",
+            "n": 2
+          },
+          {
+            "country": "AZ",
+            "n": 1
+          },
+          {
+            "country": "BG",
+            "n": 1
+          },
+          {
+            "country": "BW",
+            "n": 1
+          },
+          {
+            "country": "IQ",
+            "n": 1
+          },
+          {
+            "country": "KE",
+            "n": 1
+          },
+          {
+            "country": "LT",
+            "n": 1
+          },
+          {
+            "country": "MK",
+            "n": 1
+          },
+          {
+            "country": "NZ",
+            "n": 1
+          },
+          {
+            "country": "OM",
+            "n": 1
+          },
+          {
+            "country": "PE",
+            "n": 1
+          },
+          {
+            "country": "PR",
+            "n": 1
+          },
+          {
+            "country": "UA",
+            "n": 1
+          },
+          {
+            "country": "UG",
+            "n": 1
+          }
+        ]
+      },
+      "byHeadlineCut": [
+        {
+          "key": "0-7",
+          "label": "0-7 years",
+          "n": 264,
+          "onePage": {
+            "count": 167,
+            "share": 63.3,
+            "lo": 57.3,
+            "hi": 68.8
+          },
+          "twoPage": {
+            "count": 80,
+            "share": 30.3
+          },
+          "threePlus": {
+            "count": 17,
+            "share": 6.4
+          }
+        },
+        {
+          "key": "8+",
+          "label": "8+ years",
+          "n": 375,
+          "onePage": {
+            "count": 73,
+            "share": 19.5,
+            "lo": 15.8,
+            "hi": 23.8
+          },
+          "twoPage": {
+            "count": 217,
+            "share": 57.9
+          },
+          "threePlus": {
+            "count": 85,
+            "share": 22.7
+          }
+        }
+      ],
+      "byBand": [
+        {
+          "key": "0-2",
+          "label": "0-2 years",
+          "n": 43,
+          "onePage": {
+            "count": 31,
+            "share": 72.1,
+            "lo": 57.3,
+            "hi": 83.3
+          },
+          "twoPage": {
+            "count": 12,
+            "share": 27.9
+          },
+          "threePlus": {
+            "count": 0,
+            "share": 0
+          }
+        },
+        {
+          "key": "3-7",
+          "label": "3-7 years",
+          "n": 221,
+          "onePage": {
+            "count": 136,
+            "share": 61.5,
+            "lo": 55,
+            "hi": 67.7
+          },
+          "twoPage": {
+            "count": 68,
+            "share": 30.8
+          },
+          "threePlus": {
+            "count": 17,
+            "share": 7.7
+          }
+        },
+        {
+          "key": "8-15",
+          "label": "8-15 years",
+          "n": 170,
+          "onePage": {
+            "count": 51,
+            "share": 30,
+            "lo": 23.6,
+            "hi": 37.3
+          },
+          "twoPage": {
+            "count": 96,
+            "share": 56.5
+          },
+          "threePlus": {
+            "count": 23,
+            "share": 13.5
+          }
+        },
+        {
+          "key": "16+",
+          "label": "16+ years",
+          "n": 205,
+          "onePage": {
+            "count": 22,
+            "share": 10.7,
+            "lo": 7.2,
+            "hi": 15.7
+          },
+          "twoPage": {
+            "count": 121,
+            "share": 59
+          },
+          "threePlus": {
+            "count": 62,
+            "share": 30.2
+          }
+        }
+      ]
+    }
+  ],
+  "converterDoor": {
+    "sampleSize": 1809,
+    "windowStart": "2026-09-21",
+    "windowEnd": "2026-12-07",
+    "onePageShare": 37.5,
+    "note": "PDFs uploaded to the ATS converter, a different tool and a different user population from the checker. Shown for transparency, not as a controlled comparison."
+  },
+  "citation": "ResumeAtlas. Resume Length by Country and Career Stage: Findings from 1,294 Real Resumes. Data window 2026-09-21 to 2026-12-07. https://resumeatlas.io/resume-insights#resume-length-study",
+  "limits": [
+    "Observational data from people who chose to run the free ResumeAtlas checker on a PDF; self-selected and skewed toward software, data and engineering roles.",
+    "Country is the requester's location from the edge header, not the job market the resume targets.",
+    "Experience span is estimated from the earliest and latest year in the resume text and is approximate.",
+    "Page count is read from the PDF file. Word and plain-text uploads are not included.",
+    "The data cannot show that any length is better, that any hiring market prefers one page, or that length affects interviews."
+  ]
+}
